@@ -1,0 +1,2 @@
+meta-agents-research-environments==1.2.0
+pyarrow==19.0.1

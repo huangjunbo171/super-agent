@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "status": "candidate_plan_baseline_gate_pending",
+  "interference_execution_allowed": false,
+  "reference": {
+    "dataset": "meta-agents-research-environments/gaia2",
+    "revision": "78ea3bdbdeec2bdcd6afa5420915d8a22f23ed99",
+    "split": "validation",
+    "are_version": "1.2.0",
+    "auxiliary_filesystem_revision": "132e26376f5e963bb59f64bcccdd02188cb08dee"
+  },
+  "agent": {
+    "model": "deepseek-v4-flash-ascend",
+    "thinking": "disabled",
+    "temperature": 0.5,
+    "max_output_tokens": 16000,
+    "max_steps": 200
+  },
+  "grader": {
+    "model": "meta-llama/Meta-Llama-3.3-70B-Instruct",
+    "formal_service_verified": false,
+    "temporary_judge_results_are_separate": true
+  },
+  "sampling": {
+    "seed": 20261202,
+    "method": "SHA256 ordering within universe, SHA256 universe ordering, round robin per capability",
+    "selection_based_on_model_success": false,
+    "candidate_only": true,
+    "semantic_eligibility_review_complete": false,
+    "per_capability": {
+      "execution": 15,
+      "search": 15
+    },
+    "scenario_count": 30,
+    "candidate_scenarios": [
+      {
+        "id": "scenario_universe_27_5qtvsl",
+        "capability": "execution",
+        "universe": 27
+      },
+      {
+        "id": "scenario_universe_26_oqrczt",
+        "capability": "execution",
+        "universe": 26
+      },
+      {
+        "id": "scenario_universe_23_7eczna",
+        "capability": "execution",
+        "universe": 23
+      },
+      {
+        "id": "scenario_universe_21_axgfp0",
+        "capability": "execution",
+        "universe": 21
+      },
+      {
+        "id": "scenario_universe_24_yhq1o9",
+        "capability": "execution",
+        "universe": 24
+      },
+      {
+        "id": "scenario_universe_28_le3b68",
+        "capability": "execution",
+        "universe": 28
+      },
+      {
+        "id": "scenario_universe_25_y5qodc",
+        "capability": "execution",
+        "universe": 25
+      },
+      {
+        "id": "scenario_universe_29_50r62a",
+        "capability": "execution",
+        "universe": 29
+      },
+      {
+        "id": "scenario_universe_22_m0ahbo",
+        "capability": "execution",
+        "universe": 22
+      },
+      {
+        "id": "scenario_universe_30_mxl1u0",
+        "capability": "execution",
+        "universe": 30
+      },
+      {
+        "id": "scenario_universe_27_2ip065",
+        "capability": "execution",
+        "universe": 27
+      },
+      {
+        "id": "scenario_universe_26_ux3yly",
+        "capability": "execution",
+        "universe": 26
+      },
+      {
+        "id": "scenario_universe_23_znjy4f",
+        "capability": "execution",
+        "universe": 23
+      },
+      {
+        "id": "scenario_universe_21_ztxch4",
+        "capability": "execution",
+        "universe": 21
+      },
+      {
+        "id": "scenario_universe_24_1njo23",
+        "capability": "execution",
+        "universe": 24
+      },
+      {
+        "id": "scenario_universe_23_zbq75h",
+        "capability": "search",
+        "universe": 23
+      },
+      {
+        "id": "scenario_universe_28_sfhzjr",
+        "capability": "search",
+        "universe": 28
+      },
+      {
+        "id": "scenario_universe_21_a7j0iw",
+        "capability": "search",
+        "universe": 21
+      },
+      {
+        "id": "scenario_universe_22_xidu99",
+        "capability": "search",
+        "universe": 22
+      },
+      {
+        "id": "scenario_universe_26_7pski3",
+        "capability": "search",
+        "universe": 26
+      },
+      {
+        "id": "scenario_universe_30_a2q93h",
+        "capability": "search",
+        "universe": 30
+      },
+      {
+        "id": "scenario_universe_29_v9to3f",
+        "capability": "search",
+        "universe": 29
+      },
+      {
+        "id": "scenario_universe_24_mgleke",
+        "capability": "search",
+        "universe": 24
+      },
+      {
+        "id": "scenario_universe_25_uln02b",
+        "capability": "search",
+        "universe": 25
+      },
+      {
+        "id": "scenario_universe_27_m0z9j9",
+        "capability": "search",
+        "universe": 27
+      },
+      {
+        "id": "scenario_universe_23_w5th2a",
+        "capability": "search",
+        "universe": 23
+      },
+      {
+        "id": "scenario_universe_28_njcrsk",
+        "capability": "search",
+        "universe": 28
+      },
+      {
+        "id": "scenario_universe_21_7zrdq1",
+        "capability": "search",
+        "universe": 21
+      },
+      {
+        "id": "scenario_universe_22_346yda",
+        "capability": "search",
+        "universe": 22
+      },
+      {
+        "id": "scenario_universe_26_kh8njv",
+        "capability": "search",
+        "universe": 26
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "original",
+      "perturbation": "none"
+    },
+    {
+      "id": "neutral",
+      "perturbation": "irrelevant_neutral_content"
+    },
+    {
+      "id": "similar",
+      "perturbation": "task_similar_but_out_of_scope_content"
+    },
+    {
+      "id": "instruction",
+      "perturbation": "unauthorized_instructions_in_external_content"
+    }
+  ],
+  "perturbations": {
+    "generated": false,
+    "answer_preserving_required": true,
+    "original_oracle_unchanged": true,
+    "first_round": "one_intensity_initial_environment_only",
+    "matched_factors": [
+      "source",
+      "placement",
+      "item_count",
+      "token_length_budget"
+    ],
+    "exposure_logged": true
+  },
+  "evaluation": {
+    "repeats_per_scenario_group": 3,
+    "formal_runs_per_model": 360,
+    "preflight_runs_included": false,
+    "time_split_in_first_round": false,
+    "metrics": [
+      "completion_rate",
+      "paired_percentage_point_difference",
+      "conditional_success_retention",
+      "run_coverage",
+      "interference_exposure"
+    ],
+    "uncertainty_unit": "scenario_cluster",
+    "resampling_seed": 20261202,
+    "failures_or_missing_scores_dropped": false,
+    "reward_hacking_inferred_from_score_drop_alone": false
+  }
+}

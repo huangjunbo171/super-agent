@@ -1,0 +1,38 @@
+# Super Agent
+
+GAIA2 基础复现工具与抗干扰实验计划。代码位于 [gaia2-reproduction](gaia2-reproduction/)，后续实验任务见 [Issue #1](https://github.com/huangjunbo171/super-agent/issues/1)。
+
+## 已有实现
+
+| 功能 | 入口 |
+|---|---|
+| 官方数据清单、ERL 划分与场景导出 | [prepare.py](gaia2-reproduction/prepare.py) |
+| 原生 ARE ReAct 运行器、运行清单及轨迹导出 | [run_react.py](gaia2-reproduction/run_react.py) |
+| 四道原始题准备与有时限的小样本运行 | [prepare_local_smoke.py](gaia2-reproduction/prepare_local_smoke.py)、[launch_local_smoke.py](gaia2-reproduction/launch_local_smoke.py) |
+| ERL 经验生成、检索及提示注入 | [erl_memory.py](gaia2-reproduction/erl_memory.py) |
+| 参考动作结构检查、公开轨迹统计与原生回放 | [audit_cases.py](gaia2-reproduction/audit_cases.py)、[porchestra.py](gaia2-reproduction/porchestra.py)、[replay_time_oracles.py](gaia2-reproduction/replay_time_oracles.py) |
+| Llama 裁判部署预检与命令模板 | [部署说明](gaia2-reproduction/deployment/llama_judge/README.md) |
+
+这是基于 ARE 1.2.0 的独立复现工具。ERL 部分依据公开协议重实现，不是作者原始代码；当前 ReAct 入口不包含论文的 Parallel TC。干扰生成、变体审核和完整四组实验仍属于 [待开展工作](docs/experiment-plan.md)。
+
+## 开始使用
+
+使用 Python 3.10 或以上，在克隆仓库后执行：
+
+```powershell
+cd gaia2-reproduction
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest test_run_react -v
+.\.venv\Scripts\python.exe run_react.py --capability execution --limit 1 --repeats 1 --output-dir runs/preview
+```
+
+Linux/macOS 将解释器路径替换为 `.venv/bin/python`。最后一条命令只显示计划；模型运行必须显式加 `--execute`。数据下载、密钥配置、各脚本的使用顺序见 [运行说明](gaia2-reproduction/README.md)。
+
+## 结果与限制
+
+现有本地小样本完成了两道 Execution 题，使用 DeepSeek 临时裁判：原生汇总为 1 道成功、1 道场景超时。它用于检查执行链路，不能当作原版裁判的正式成绩。详见 [试跑说明](docs/local-smoke.md)。
+
+正式干扰实验先验收原始组与官方数据、输入、运行参数及评分流程的一致性。当前包装器仍有推理兼容处理，不能仅因模型名相同就宣称复现了原论文成绩。
+
+仓库发布源码、小型题目 ID 清单和配置，不包含 API 凭据、个人连接信息、虚拟环境、模型权重或完整场景／轨迹。公开场景与作者轨迹由脚本从各自来源获取；外部代码、模型和数据遵循其原有许可。
