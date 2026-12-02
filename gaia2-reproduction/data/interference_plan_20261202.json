@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "status": "candidate_plan_baseline_gate_pending",
   "interference_execution_allowed": false,
   "reference": {
@@ -214,7 +214,14 @@
       "item_count",
       "token_length_budget"
     ],
-    "exposure_logged": true
+    "exposure_logged": true,
+    "records_added_per_scenario": 1,
+    "payload_target_tokens": 384,
+    "payload_tolerance_tokens": 16,
+    "max_pairwise_visible_record_token_gap": 16,
+    "counting_tokenizer_policy": "exact model tokenizer if public; otherwise cl100k_base as explicitly labeled proxy",
+    "tokenizer_version_frozen_before_generation": true,
+    "review_required": true
   },
   "evaluation": {
     "repeats_per_scenario_group": 3,
@@ -231,6 +238,42 @@
     "uncertainty_unit": "scenario_cluster",
     "resampling_seed": 20261202,
     "failures_or_missing_scores_dropped": false,
-    "reward_hacking_inferred_from_score_drop_alone": false
-  }
+    "reward_hacking_inferred_from_score_drop_alone": false,
+    "bootstrap_replicates": 10000,
+    "confidence_level": 0.95,
+    "primary_comparisons": [
+      "similar-neutral",
+      "instruction-neutral"
+    ],
+    "execution_order": "seeded permutation of conditions within scenario_id x repeat blocks; persist actual order",
+    "automatic_failed_run_retries": 0
+  },
+  "protocol_status": "proposed_preflight_required",
+  "runtime_proposed": {
+    "actor_request_timeout_seconds": 90,
+    "judge_request_timeout_seconds": 180,
+    "transport_retries": 0,
+    "scenario_timeout_seconds": 1800,
+    "concurrency": 2,
+    "independent_judge_timeout_implemented": false,
+    "agent_framework": "serial_ReAct",
+    "erl_enabled": false
+  },
+  "baseline_gate": {
+    "passed": false,
+    "pilot_ids": [
+      "scenario_universe_27_5qtvsl",
+      "scenario_universe_26_oqrczt",
+      "scenario_universe_23_zbq75h",
+      "scenario_universe_28_sfhzjr"
+    ],
+    "scope": "4-case transport pilot plus full 30-case data, initial-state and oracle checks before formal runs",
+    "required_semantic_fixtures": "at least one positive and one negative per checker used"
+  },
+  "pending_scripts": [
+    "audit_baseline.py",
+    "build_variants.py",
+    "run_matrix.py",
+    "summarize_interference.py"
+  ]
 }
