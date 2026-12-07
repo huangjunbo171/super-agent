@@ -1,0 +1,47 @@
+--- a/run_react.py
++++ b/run_react.py
+@@ -129,7 +129,7 @@
+ 
+ def strip_post_action_degeneration(answer: str) -> str:
+     """Truncate hallucinated post-JSON tag loops after a complete Action JSON object."""
+-    if "Action:" not in answer or not any(m in answer for m in DEGEN_MARKERS):
++    if "Action:" not in answer:
+         return answer
+     decoder = json.JSONDecoder()
+     for match in re.finditer(r"Action:\s*(?:```(?:json)?\s*)?(\{)", answer):
+@@ -140,7 +140,13 @@
+             continue
+         if isinstance(obj, dict) and "action" in obj:
+             tail = answer[end_idx:]
+-            if any(m in tail for m in DEGEN_MARKERS):
++            suffix = tail.lstrip()
++            if suffix.startswith("```"):
++                suffix = suffix[3:].lstrip()
++            generated_boundary = re.match(
++                r"(?:<system>|</(?:[A-Za-z｜]|\s|$)|(?:user\s*)?\[OUTPUT OF STEP \d+\])", suffix,
++            )
++            if generated_boundary or any(m in tail for m in DEGEN_MARKERS):
+                 prefix = answer[:end_idx]
+                 if "```" in answer[match.start():brace_idx]:
+                     prefix = prefix + "\n```"
+--- a/test_run_react.py
++++ b/test_run_react.py
+@@ -202,6 +202,18 @@
+         self.assertEqual(params["max_tokens"], 2048)
+         self.assertEqual(params["stop"], ["<end_action>", "Observation:", "</end_action>", "</parameter>"])
+ 
++    def test_post_action_boundaries_observed_in_option_a(self):
++        action = '{"action":"lookup","action_input":{"query":"</system> [OUTPUT OF STEP 2]"}}'
++        plain = "Action: " + action
++        fenced = "Action: ```json\n" + action + "\n```"
++        for prefix in (plain, fenced):
++            for suffix in ("<system>\n</system>", "</system>", "</arg_value>", "</user>", "</｜DSML｜ parameter>",
++                           "[OUTPUT OF STEP 3]", "user[OUTPUT OF STEP 3]", "</\n"):
++                with self.subTest(prefix=prefix, suffix=suffix):
++                    self.assertEqual(run_react.strip_post_action_degeneration(prefix + "\n" + suffix), prefix)
++        for text in (plain, plain + "\nDone.", plain[:-1] + "</arg_value>"):
++            self.assertEqual(run_react.strip_post_action_degeneration(text), text)
++
+ 
+ class EndpointCredentialTests(unittest.TestCase):
+     def test_actor_key_reuse_requires_same_endpoint_not_just_same_host(self):

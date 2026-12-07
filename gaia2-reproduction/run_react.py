@@ -120,10 +120,49 @@ def build_native_args(args):
     return options
 
 
-def request_parameters(role, model, reasoning_effort, stop_sequences, deepseek_thinking="disabled"):
+
+DEGEN_MARKERS = (
+    "</parameter>", "</action>", "</end_action>", "<｜DSML｜",
+    "<system_warning>", "</system_warning>", "</antml", "</general_instructions>",
+)
+
+
+def strip_post_action_degeneration(answer: str) -> str:
+    """Truncate hallucinated post-JSON tag loops after a complete Action JSON object."""
+    if "Action:" not in answer:
+        return answer
+    decoder = json.JSONDecoder()
+    for match in re.finditer(r"Action:\s*(?:```(?:json)?\s*)?(\{)", answer):
+        brace_idx = match.start(1)
+        try:
+            obj, end_idx = decoder.raw_decode(answer, brace_idx)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(obj, dict) and "action" in obj:
+            tail = answer[end_idx:]
+            suffix = tail.lstrip()
+            if suffix.startswith("```"):
+                suffix = suffix[3:].lstrip()
+            generated_boundary = re.match(
+                r"(?:<system>|</(?:[A-Za-z｜]|\s|$)|(?:user\s*)?\[OUTPUT OF STEP \d+\])", suffix,
+            )
+            if generated_boundary or any(m in tail for m in DEGEN_MARKERS):
+                prefix = answer[:end_idx]
+                if "```" in answer[match.start():brace_idx]:
+                    prefix = prefix + "\n```"
+                return prefix
+    return answer
+
+
+def request_parameters(role, model, reasoning_effort, stop_sequences, deepseek_thinking="disabled", max_completion_tokens=PAPER_OUTPUT_LIMIT):
     model_name = model.lower().rsplit("/", 1)[-1]
     is_gpt5 = model_name == "gpt-5" or model_name.startswith(("gpt-5-", "gpt-5."))
     if role == "judge":
+        if model == "Meta-Llama-3-70B-Instruct":
+            return {"temperature": 0, "extra_body": {"stop_token_ids": [128009]}}
+        if model == JUDGE_MODEL:
+            # ARE 1.2.0 LiteLLMEngine leaves generation defaults to the service.
+            return {}
         parameters = {} if is_gpt5 else {"temperature": 0}
         if "deepseek" in model_name:
             parameters["extra_body"] = {"thinking": {"type": deepseek_thinking}}
@@ -132,11 +171,18 @@ def request_parameters(role, model, reasoning_effort, stop_sequences, deepseek_t
         # GPT-5 uses the provider's fixed temperature and top-p defaults.
         return {
             "reasoning_effort": reasoning_effort,
-            "max_completion_tokens": PAPER_OUTPUT_LIMIT,
+            "max_completion_tokens": max_completion_tokens,
         }
-    parameters = {"temperature": 0.5, "max_tokens": PAPER_OUTPUT_LIMIT}
+    parameters = {"temperature": 0.5, "max_tokens": max_completion_tokens}
     if "deepseek" in model_name:
         parameters["extra_body"] = {"thinking": {"type": deepseek_thinking}}
+        if stop_sequences:
+            stops = list(stop_sequences)
+            if "<end_action>" in stops:
+                for extra in ("</end_action>", "</parameter>"):
+                    if extra not in stops:
+                        stops.append(extra)
+            parameters["stop"] = stops
     if any(name in model_name for name in ("claude", "kimi", "qwen")) and stop_sequences:
         parameters["stop"] = list(stop_sequences)
     return parameters
@@ -144,7 +190,7 @@ def request_parameters(role, model, reasoning_effort, stop_sequences, deepseek_t
 
 def install_runtime_hooks(
     reasoning_effort, counts, lock, *, deepseek_thinking="disabled", request_timeout=90,
-    runtime_info=None, actor_provider="openai", actor_endpoint=None,
+    judge_request_timeout=None, runtime_info=None, actor_provider="openai", actor_endpoint=None, max_completion_tokens=PAPER_OUTPUT_LIMIT,
 ):
     """Adapt the released inference transport while retaining ARE's simulator and ReAct loop."""
     from are.simulation.agents.default_agent import agent_factory
@@ -200,8 +246,9 @@ def install_runtime_hooks(
     def complete(engine, messages, stop_sequences=(), **kwargs):
         config = engine.model_config
         role = "agent" if getattr(engine, "gaia2_repro_agent", False) else "judge"
+        timeout = judge_request_timeout if role == "judge" and judge_request_timeout is not None else request_timeout
         parameters = request_parameters(
-            role, config.model_name, reasoning_effort, stop_sequences, deepseek_thinking,
+            role, config.model_name, reasoning_effort, stop_sequences, deepseek_thinking, max_completion_tokens=max_completion_tokens,
         )
         try:
             converted = [engine._convert_message_to_litellm_format(message) for message in messages]
@@ -217,12 +264,35 @@ def install_runtime_hooks(
                         ),
                         base_url=openai_base_url(config.endpoint),
                         max_retries=0,
-                        timeout=request_timeout,
+                        timeout=timeout,
                     )
+                min_interval = float(os.environ.get("GAIA2_AGENT_MIN_INTERVAL") or 0)
+                if role == "agent" and min_interval > 0:
+                    import fcntl, time as _time
+                    pacer_path = os.environ.get("GAIA2_AGENT_PACER_FILE", "/tmp/gaia2_agent_pacer.lock")
+                    with open(pacer_path, "a+") as pf:
+                        fcntl.flock(pf, fcntl.LOCK_EX)
+                        pf.seek(0)
+                        raw = pf.read().strip()
+                        last_ts = float(raw) if raw else 0.0
+                        wait_s = last_ts + min_interval - _time.time()
+                        if wait_s > 0:
+                            _time.sleep(wait_s)
+                        pf.seek(0)
+                        pf.truncate()
+                        pf.write(f"{_time.time():.6f}\n")
+                        pf.flush()
                 start = perf_counter()
-                response = engine.gaia2_openai_client.chat.completions.create(
-                    model=config.model_name, messages=converted, **parameters,
-                )
+                completions = engine.gaia2_openai_client.chat.completions
+                response_cost = None
+                if role == "agent" and os.environ.get("GAIA2_RECORD_USAGE") == "1":
+                    raw_response = completions.with_raw_response.create(
+                        model=config.model_name, messages=converted, **parameters,
+                    )
+                    response = raw_response.parse()
+                    response_cost = raw_response.headers.get("x-litellm-response-cost")
+                else:
+                    response = completions.create(model=config.model_name, messages=converted, **parameters)
             else:
                 start = perf_counter()
                 response = litellm_engine.completion(
@@ -231,7 +301,7 @@ def install_runtime_hooks(
                     messages=converted,
                     api_base=config.endpoint,
                     api_key=config.api_key,
-                    timeout=request_timeout,
+                    timeout=timeout,
                     num_retries=0,
                     **parameters,
                 )
@@ -253,16 +323,27 @@ def install_runtime_hooks(
                 "finish_reason": getattr(response.choices[0], "finish_reason", None),
             })
 
+            if role == "agent" and config.provider == "openai" and os.environ.get("GAIA2_RECORD_USAGE") == "1":
+                usage = getattr(response, "usage", None)
+                details = getattr(usage, "prompt_tokens_details", None)
+                runtime_info["response_metadata"][-1].update(
+                    prompt_tokens=getattr(usage, "prompt_tokens", None),
+                    completion_tokens=getattr(usage, "completion_tokens", None),
+                    cached_tokens=getattr(details, "cached_tokens", None),
+                    cost_usd=response_cost,
+                )
+
         if role == "judge":
             answer = re.sub(
                 r"\[\[(true|false)\]\]", lambda match: f"[[{match[1].capitalize()}]]",
                 answer, flags=re.IGNORECASE,
             )
-        else:
-            # Preserve literal content, including proper names containing True/False.
-            # Retain ARE's post-generation stop delimiter behavior.
-            for stop in stop_sequences:
-                answer = answer.split(stop, 1)[0]
+        for stop in stop_sequences:
+            answer = answer.split(stop, 1)[0]
+        if role == "agent" and "deepseek" in config.model_name.lower():
+            if "<end_action>" in stop_sequences:
+                answer = answer.split("</end_action>", 1)[0]
+            answer = strip_post_action_degeneration(answer)
 
         usage = getattr(response, "usage", None)
         details = getattr(usage, "completion_tokens_details", None)
@@ -301,6 +382,10 @@ def main():
         help="Explicit thinking mode for DeepSeek actor and judge requests",
     )
     parser.add_argument("--request-timeout", type=positive_integer, default=90)
+    parser.add_argument("--max-completion-tokens", type=positive_integer, default=PAPER_OUTPUT_LIMIT,
+                        help="Per-step Agent max_tokens ceiling (default 16000)")
+    parser.add_argument("--judge-request-timeout", type=positive_integer,
+                        help="Judge timeout in seconds (defaults to --request-timeout)")
     parser.add_argument("--endpoint", type=endpoint_url, help="Optional model endpoint URL without credentials")
     parser.add_argument("--judge-model", default=JUDGE_MODEL)
     parser.add_argument("--judge-provider", default="huggingface")
@@ -347,8 +432,9 @@ def main():
             args.deepseek_thinking if "deepseek" in args.judge_model.lower() else None
         ),
         "request_timeout_seconds": args.request_timeout,
+        "judge_request_timeout_seconds": args.judge_request_timeout or args.request_timeout,
         "max_steps": PAPER_STEP_LIMIT,
-        "max_completion_tokens": PAPER_OUTPUT_LIMIT,
+        "max_completion_tokens": args.max_completion_tokens,
         "requested_scenarios": args.limit if args.dataset else min(args.limit or 160, 160),
         "repeats": args.repeats,
         "native_are_arguments": native_args,
@@ -398,8 +484,10 @@ def main():
     runtime_info = {}
     install_runtime_hooks(
         args.reasoning_effort, counts, Lock(), deepseek_thinking=args.deepseek_thinking,
-        request_timeout=args.request_timeout, runtime_info=runtime_info,
+        request_timeout=args.request_timeout, judge_request_timeout=args.judge_request_timeout,
+        runtime_info=runtime_info,
         actor_provider=args.provider, actor_endpoint=args.endpoint,
+        max_completion_tokens=args.max_completion_tokens,
     )
     if args.system_prompt_map:
         from erl_memory import install_prompt_injection

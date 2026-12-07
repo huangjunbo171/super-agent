@@ -24,6 +24,8 @@ from are.simulation.agents.default_agent import agent_factory
 from are.simulation.agents.llm.litellm.litellm_engine import LiteLLMEngine, LiteLLMModelConfig
 from are.simulation.agents.llm.llm_engine_builder import LLMEngineBuilder
 from are.simulation.time_manager import TimeManager
+from are.simulation.agents.llm.litellm import litellm_engine
+from litellm.types.utils import ModelResponse
 
 
 class BaselineRuntimeTests(unittest.TestCase):
@@ -36,11 +38,12 @@ class BaselineRuntimeTests(unittest.TestCase):
             (LiteLLMEngine, "chat_completion"),
         ):
             self.addCleanup(setattr, owner, name, getattr(owner, name))
+        self.reference_completion = LiteLLMEngine.chat_completion
         self.counts = Counter()
         self.runtime = {}
         run_react.install_runtime_hooks(
             "minimal", self.counts, Lock(), deepseek_thinking="disabled",
-            request_timeout=45, runtime_info=self.runtime,
+            request_timeout=45, judge_request_timeout=180, runtime_info=self.runtime,
         )
 
     def test_real_are_builder_preserves_200_steps_at_both_levels(self):
@@ -97,6 +100,29 @@ class BaselineRuntimeTests(unittest.TestCase):
             "returned_model": "deepseek-v4-flash-ascend", "finish_reason": "stop",
         }])
 
+    def test_formal_judge_matches_native_transport_for_saved_responses(self):
+        engine = LiteLLMEngine(LiteLLMModelConfig(
+            model_name=run_react.JUDGE_MODEL, provider="openai", api_key="offline",
+        ))
+        messages = [{"role": "user", "content": "Evaluate the saved response."}]
+        for marker in ("[[True]]", "[[False]]", "[[TRUE]]", "[[Success]]", "[[Failure]]"):
+            with self.subTest(marker=marker):
+                response = ModelResponse(
+                    model=run_react.JUDGE_MODEL,
+                    choices=[{"message": {"role": "assistant", "content": marker + "<end>tail"}}],
+                )
+                with patch.object(litellm_engine, "completion", return_value=response) as reference:
+                    native, _ = self.reference_completion(engine, messages, ["<end>"])
+                with patch("openai.OpenAI") as constructor:
+                    client = constructor.return_value
+                    engine.gaia2_openai_client = client
+                    client.chat.completions.create.return_value = response
+                    actual, _ = engine.chat_completion(messages, ["<end>"])
+                self.assertEqual(actual, {"[[TRUE]]": "[[True]]"}.get(marker, marker))
+                request = client.chat.completions.create.call_args.kwargs
+                native_request = reference.call_args.kwargs
+                self.assertEqual(request, {k: native_request[k] for k in ("model", "messages")})
+
     def test_temporary_deepseek_judge_disables_thinking_and_keeps_temperature_zero(self):
         parameters = run_react.request_parameters(
             "judge", "deepseek-v4-flash-ascend", "minimal", [], "disabled",
@@ -106,7 +132,7 @@ class BaselineRuntimeTests(unittest.TestCase):
         })
         self.assertEqual(
             run_react.request_parameters("judge", run_react.JUDGE_MODEL, "minimal", []),
-            {"temperature": 0},
+            {},
         )
 
 
@@ -135,6 +161,7 @@ class BaselineRuntimeTests(unittest.TestCase):
                 ))
                 engine.gaia2_repro_agent = role == "agent"
                 engine.chat_completion([{"role": "user", "content": "synthetic"}])
+                self.assertEqual(clients[-1][0]["timeout"], 45 if role == "agent" else 180)
                 self.assertEqual(clients[-1][0]["api_key"], expected)
                 self.assertEqual(clients[-1][0]["base_url"], endpoint)
         recorded = json.dumps(self.runtime)
@@ -156,6 +183,36 @@ class BaselineRuntimeTests(unittest.TestCase):
         client.assert_not_called()
         self.assertIn("JUDGE_API_KEY", stderr.getvalue())
         self.assertNotIn("actor-test-only", stderr.getvalue())
+
+
+
+    def test_strip_post_action_degeneration_and_custom_max_tokens(self):
+        clean = 'Thought: Check contacts.\n\nAction:\n{\n  "action": "Contacts__get_contacts",\n  "action_input": {"offset": 0}\n}'
+        for garbage in (
+            "\n</parameter>\n</parameter>\n</parameter>",
+            "\n\n<｜DSML｜ calls>\n</｜DSML｜ invoke>\n</｜DSML｜ calls>",
+            "\n<system_warning>You have reached the maximum number of steps.</system_warning>",
+        ):
+            self.assertEqual(run_react.strip_post_action_degeneration(clean + garbage), clean)
+        self.assertEqual(run_react.strip_post_action_degeneration(clean), clean)
+        params = run_react.request_parameters(
+            "agent", "deepseek-v4-flash-ascend", "minimal", ["<end_action>", "Observation:"],
+            "disabled", max_completion_tokens=2048,
+        )
+        self.assertEqual(params["max_tokens"], 2048)
+        self.assertEqual(params["stop"], ["<end_action>", "Observation:", "</end_action>", "</parameter>"])
+
+    def test_post_action_boundaries_observed_in_option_a(self):
+        action = '{"action":"lookup","action_input":{"query":"</system> [OUTPUT OF STEP 2]"}}'
+        plain = "Action: " + action
+        fenced = "Action: ```json\n" + action + "\n```"
+        for prefix in (plain, fenced):
+            for suffix in ("<system>\n</system>", "</system>", "</arg_value>", "</user>", "</｜DSML｜ parameter>",
+                           "[OUTPUT OF STEP 3]", "user[OUTPUT OF STEP 3]", "</\n"):
+                with self.subTest(prefix=prefix, suffix=suffix):
+                    self.assertEqual(run_react.strip_post_action_degeneration(prefix + "\n" + suffix), prefix)
+        for text in (plain, plain + "\nDone.", plain[:-1] + "</arg_value>"):
+            self.assertEqual(run_react.strip_post_action_degeneration(text), text)
 
 
 class EndpointCredentialTests(unittest.TestCase):

@@ -1,0 +1,41 @@
+{
+  "seed": 20261202,
+  "protocol_version": "v2_1B_2A_optionA_max2048_stripdegen",
+  "conditions": [
+    "original",
+    "neutral",
+    "similar",
+    "instruction"
+  ],
+  "variant_manifest_sha256": "93ac083aa1ef6bead167c4ff80114d85805085f858603b64c3b3e0a91894c6c3",
+  "runner_sha256": "e9ac18f070cc3b3baa31f25dc4681f39282a1942f5d8f11975595f67861e7dea",
+  "scheduler_sha256": "63ed41f1608fa2fe870eddcc0a2495a8d1473c16ace32492ba441494171b24e0",
+  "judge_is_substitute": true,
+  "judge_model": "/home/user/persona-finetune/models/Meta-Llama-3-70B-Instruct",
+  "judge_temperature": 0,
+  "stop_token_ids": [
+    128009
+  ],
+  "agent": "deepseek-v4-flash-ascend",
+  "agent_temperature": 0.5,
+  "agent_max_tokens": 2048,
+  "agent_stop_sequences": [
+    "<end_action>",
+    "Observation:",
+    "</end_action>",
+    "</parameter>"
+  ],
+  "post_action_degeneration_truncation": true,
+  "thinking": "disabled",
+  "request_timeout": 300,
+  "judge_request_timeout": 300,
+  "scenario_timeout": 1800,
+  "automatic_failed_run_retries": 0,
+  "concurrency": 6,
+  "agent_min_interval_seconds": 3.4,
+  "active_conditions": [
+    "original",
+    "neutral",
+    "similar"
+  ]
+}

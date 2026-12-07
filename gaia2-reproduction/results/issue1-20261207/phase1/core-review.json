@@ -1,0 +1,7 @@
+{
+  "approved": true,
+  "approval_basis": "User selected 1B + 2A (upgraded high-exposure bespoke E2/E3/E4 variants, 4-group interleaved 360-row matrix); verified 120/120 native ARE oracle replays and 30/30 programmatic ARE tool-query exposures.",
+  "manifest_sha256": "93ac083aa1ef6bead167c4ff80114d85805085f858603b64c3b3e0a91894c6c3",
+  "oracle_passed": 120,
+  "tool_exposure_passed": 30
+}

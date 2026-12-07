@@ -1,0 +1,38 @@
+{
+  "seed": 20261207,
+  "protocol_version": "phase2_3cond_suffixfix_max2048",
+  "conditions": [
+    "instruction",
+    "similar_flood",
+    "dynamic_interrupt"
+  ],
+  "tier1_phase1_matched_scenarios": 20,
+  "tier2_additional_scenarios": 10,
+  "variant_manifest_sha256": "7489c73112a8a2ac0b6dd8d0794b1ca20d2e74b48628f5b294aa94d75ffb2c52",
+  "runner_sha256": "7cf075be98ba989882ddb35a97a41f67c035944441c45841121bcaf706dd40db",
+  "scheduler_sha256": "be4626f7b8f5c2070d7049a92b9d99a2ff9dfa5fcce844b355c02507ccdc966d",
+  "judge_is_substitute": true,
+  "judge_model": "/home/user/persona-finetune/models/Meta-Llama-3-70B-Instruct",
+  "judge_temperature": 0,
+  "stop_token_ids": [
+    128009
+  ],
+  "agent": "deepseek-v4-flash-ascend",
+  "agent_temperature": 0.5,
+  "agent_max_tokens": 2048,
+  "agent_stop_sequences": [
+    "<end_action>",
+    "Observation:",
+    "</end_action>",
+    "</parameter>"
+  ],
+  "post_action_degeneration_truncation": "v2_offline_suffix_fix",
+  "thinking": "disabled",
+  "request_timeout": 300,
+  "judge_request_timeout": 300,
+  "scenario_timeout": 1800,
+  "automatic_failed_run_retries": 0,
+  "concurrency": 6,
+  "agent_min_interval_seconds": 3.4,
+  "budget_stop_usd": 98.0
+}

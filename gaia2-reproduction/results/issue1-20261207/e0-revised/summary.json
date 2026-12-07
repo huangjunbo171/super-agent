@@ -1,0 +1,29 @@
+{
+  "scores": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "scenario_ids": [
+    "scenario_universe_27_5qtvsl",
+    "scenario_universe_26_oqrczt",
+    "scenario_universe_23_zbq75h",
+    "scenario_universe_28_sfhzjr"
+  ],
+  "semantic_by_checker": {
+    "email_checker": true,
+    "event_checker": true,
+    "signature_checker": true,
+    "tone_checker": true,
+    "user_message_checker": true
+  },
+  "paired_regrades": 4,
+  "judge_is_substitute": true,
+  "judge_temperature": 0,
+  "stop_token_ids": [
+    128009
+  ],
+  "run_react_sha256": "57ef52124164ec6c0db3f023c91d74a776c208730390bb45ddb020f29e6f4872",
+  "reference_sha256": "e1df6a2f7dfcf428fcffbd8e9a1de076bf23c876387bd6f184961a2c64f3e66c"
+}

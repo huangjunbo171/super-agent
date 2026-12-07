@@ -1,0 +1,33 @@
+{
+  "formal_process_uses_candidate": false,
+  "unit_tests_passed": 10,
+  "run_ids": [
+    "scenario_universe_21_axgfp0-2-original",
+    "scenario_universe_21_axgfp0-2-similar",
+    "scenario_universe_26_ux3yly-3-neutral",
+    "scenario_universe_26_ux3yly-3-original",
+    "scenario_universe_21_axgfp0-2-neutral",
+    "scenario_universe_26_ux3yly-3-similar"
+  ],
+  "assistant_messages": 203,
+  "before": {
+    "messages": 144,
+    "characters": 501433,
+    "patterns": {
+      "simulated_step": 41,
+      "closing_system": 65,
+      "closing_dsml": 12,
+      "closing_arg_value": 29,
+      "closing_user": 17
+    }
+  },
+  "after": {
+    "messages": 0,
+    "characters": 0,
+    "patterns": {}
+  },
+  "changed": 152,
+  "intact_first_actions": 152,
+  "removed_characters": 501497,
+  "candidate_sha256": "7cf075be98ba989882ddb35a97a41f67c035944441c45841121bcaf706dd40db"
+}

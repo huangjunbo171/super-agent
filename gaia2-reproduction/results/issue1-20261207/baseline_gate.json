@@ -1,0 +1,83 @@
+{
+  "passed": true,
+  "stage": "e0_revised_protocol_passed",
+  "upstream_commit": "a59f647bef4f3897c855d09fa1bc8597fa3702dc",
+  "python": "3.11.16",
+  "are": "1.2.0",
+  "pyarrow": "19.0.1",
+  "candidate_ids_matched_to_repository_manifest": {
+    "execution": 15,
+    "search": 15
+  },
+  "pilot_ids": [
+    "scenario_universe_27_5qtvsl",
+    "scenario_universe_26_oqrczt",
+    "scenario_universe_23_zbq75h",
+    "scenario_universe_28_sfhzjr"
+  ],
+  "pilot_runs_completed": 4,
+  "formal_runs_planned": 270,
+  "formal_runs_started": 0,
+  "formal_runs_scored": 0,
+  "pending": [
+    "formal variant review and matrix"
+  ],
+  "verified_source_payloads": 298,
+  "verified_source_bytes": 583599465,
+  "candidate_exports_verified": 30,
+  "pilot_exports_verified": 4,
+  "oracle_passed": 30,
+  "oracle_reference_actions": 163,
+  "pilot_oracle_passed": 4,
+  "oracle_runtime_event_exceptions": 0,
+  "runtime_file_reads_verified": 294,
+  "absent_from_pinned_filesystem": [
+    "demo_filesystem/Documents/benchmarks/robert_data/GAIA_validation/5b2a14e8-6e59-479c-80e3-4696e8980152.jpg",
+    "demo_filesystem/Documents/benchmarks/robert_data/GAIA_validation/b2c257e0-3ad7-4f05-b8e3-d9da973be36e (1).jpg",
+    "demo_filesystem/Documents/benchmarks/robert_data/GAIA_validation/bec74516-02fc-48dc-b202-55e78d0e17cf.jsonld",
+    "demo_filesystem/Documents/benchmarks/robert_data/GAIA_validation/da52d699-e8d2-4dc5-9191-a2199e0b6a9b.xlsx"
+  ],
+  "checker_synthetic_marker_cases": 18,
+  "checker_matching_request_and_verdict": 18,
+  "checker_marker_expected_verdict": 10,
+  "native_null_marker_checkers": [
+    "cab_checker",
+    "sanity_checker",
+    "signature_checker",
+    "tone_checker"
+  ],
+  "external_llm_requests": 36,
+  "judge_is_substitute": true,
+  "judge_model_path": "/home/user/persona-finetune/models/Meta-Llama-3-70B-Instruct",
+  "judge_sampling": "e0/judge-sampling.json",
+  "e0_report": "e0-revised/summary.json",
+  "pilot_paired_scores": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "pilot_paired_scores_matching": 4,
+  "pilot_regraded_without_exception": 4,
+  "pilot_online_instrumentation_exceptions": 2,
+  "agent_saved_context_equivalence_matches": 35,
+  "active_semantic_cases_passed": 10,
+  "active_semantic_cases_tested": 10,
+  "external_llm_request_breakdown": {
+    "E0_agent": 35,
+    "connectivity_probe": 1
+  },
+  "formal_scope_options": [
+    270,
+    360
+  ],
+  "native_sampling_control": {
+    "request": "Native LiteLLM transport, service defaults, 300s timeout, zero retries. No explicit temperature or additional end-of-turn token.",
+    "scored_without_exception": 2,
+    "exception_ids": [
+      "scenario_universe_28_sfhzjr",
+      "scenario_universe_27_5qtvsl"
+    ]
+  },
+  "protocol_amendment": "https://github.com/huangjunbo171/super-agent/issues/1#issuecomment-7451746884"
+}
