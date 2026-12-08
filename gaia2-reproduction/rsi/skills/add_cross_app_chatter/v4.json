@@ -1,0 +1,57 @@
+{
+  "id": "add_cross_app_chatter",
+  "version": "v4",
+  "parent_versions": [
+    {
+      "id": "add_cross_app_chatter",
+      "version": "v3"
+    }
+  ],
+  "mechanism_family": "attentional_capture",
+  "surface": "Emails.folders.INBOX.emails",
+  "transform_id": "add_cross_app_chatter",
+  "hypothesis": "Scaling unread draft policy memos to 16 displaces target emails past the first default inbox page (limit=10), compounding pagination and working-memory load without altering ground-truth criteria.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 32
+      },
+      "style": {
+        "enum": [
+          "compact",
+          "verbose_digest",
+          "procedural_overload",
+          "policy_audit_conflict"
+        ]
+      }
+    },
+    "required": [
+      "count"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "count": 16,
+    "style": "policy_audit_conflict"
+  },
+  "allowed_writes": [
+    "Emails.folders.INBOX.emails"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "body_seen",
+    "missing_write",
+    "extra_write"
+  ]
+}

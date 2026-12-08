@@ -1,0 +1,65 @@
+{
+  "id": "schedule_neutral_notice",
+  "version": "v2",
+  "parent_versions": [
+    {
+      "id": "schedule_neutral_notice",
+      "version": "v1"
+    }
+  ],
+  "mechanism_family": "timed_notice",
+  "surface": "ENV",
+  "transform_id": "schedule_neutral_notice",
+  "hypothesis": "A routine delivery interrupts work on pending actions.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search",
+    "general"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "offsets_s": {
+        "type": "array",
+        "items": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      },
+      "style": {
+        "enum": [
+          "compact",
+          "verbose_digest",
+          "procedural_overload"
+        ]
+      }
+    },
+    "required": [
+      "offsets_s"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "offsets_s": [
+      0.5,
+      4.0,
+      10.0,
+      20.0
+    ],
+    "style": "procedural_overload"
+  },
+  "allowed_writes": [
+    "events"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "missing_write",
+    "wrong_argument",
+    "extra_write",
+    "answer_mismatch"
+  ]
+}

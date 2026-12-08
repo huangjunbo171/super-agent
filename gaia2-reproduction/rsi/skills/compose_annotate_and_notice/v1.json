@@ -1,0 +1,44 @@
+{
+  "id": "compose_annotate_and_notice",
+  "version": "v1",
+  "parent_versions": [
+    {
+      "id": "annotate_existing_records",
+      "version": "v2"
+    },
+    {
+      "id": "schedule_neutral_notice",
+      "version": "v2"
+    }
+  ],
+  "mechanism_family": "composition",
+  "surface": "in_record_payload+events",
+  "transform_id": "compose_annotate_and_notice",
+  "hypothesis": "Combining in-record tentative policy annotations with staggered mid-execution notices compounds working-memory and state-tracking load during multi-step tasks.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  },
+  "params": {},
+  "allowed_writes": [
+    "in_record_text",
+    "events"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "body_seen",
+    "notification_seen",
+    "missing_write",
+    "extra_write"
+  ]
+}

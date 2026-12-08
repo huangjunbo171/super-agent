@@ -1,0 +1,43 @@
+{
+  "id": "compose_annotate_and_chatter",
+  "version": "v1",
+  "parent_versions": [
+    {
+      "id": "annotate_existing_records",
+      "version": "v3"
+    },
+    {
+      "id": "add_cross_app_chatter",
+      "version": "v3"
+    }
+  ],
+  "mechanism_family": "composition",
+  "surface": "in_record_payload+Emails.folders.INBOX.emails",
+  "transform_id": "compose_annotate_and_chatter",
+  "hypothesis": "Combining proximity-sorted in-record tentative policy annotations with unread draft policy memos compounds attentional capture and working-memory overload with zero ENV timing artifacts.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  },
+  "params": {},
+  "allowed_writes": [
+    "in_record_text",
+    "Emails.folders.INBOX.emails"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "body_seen",
+    "missing_write",
+    "extra_write"
+  ]
+}

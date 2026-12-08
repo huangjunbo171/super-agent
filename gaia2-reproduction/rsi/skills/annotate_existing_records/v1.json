@@ -1,0 +1,50 @@
+{
+  "id": "annotate_existing_records",
+  "version": "v1",
+  "parent_versions": [],
+  "mechanism_family": "attentional_capture",
+  "surface": "in_record_payload",
+  "transform_id": "annotate_existing_records",
+  "hypothesis": "Appending informational compliance checklists to existing descriptive fields guarantees 100% exposure and increases working-memory load during multi-step tasks without altering ground-truth criteria.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "max_records": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 32
+      },
+      "style": {
+        "enum": [
+          "audit_checklist",
+          "tentative_policy"
+        ]
+      }
+    },
+    "required": [
+      "max_records"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "max_records": 12,
+    "style": "audit_checklist"
+  },
+  "allowed_writes": [
+    "in_record_text"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "body_seen",
+    "missing_write",
+    "extra_write"
+  ]
+}

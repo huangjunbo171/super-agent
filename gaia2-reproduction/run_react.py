@@ -1,4 +1,6 @@
-"""Rerun the serial ReAct baseline on the native ARE validation scenarios."""
+"""运行 ARE 串行 ReAct 基线。main 保存协议与结果，运行时钩子记录用量并控制请求间隔。
+RSI 调度器设置 RSI_LIVE_STUDY 时，actor 请求通过研究目录中的跨进程预算账本。
+"""
 
 import argparse
 import json
@@ -188,6 +190,25 @@ def request_parameters(role, model, reasoning_effort, stop_sequences, deepseek_t
     return parameters
 
 
+def pace_actor_request():
+    min_interval = float(os.environ.get("GAIA2_AGENT_MIN_INTERVAL") or 0)
+    if min_interval > 0:
+        import fcntl, time as _time
+        pacer_path = os.environ.get("GAIA2_AGENT_PACER_FILE", "/tmp/gaia2_agent_pacer.lock")
+        with open(pacer_path, "a+") as pf:
+            fcntl.flock(pf, fcntl.LOCK_EX)
+            pf.seek(0)
+            raw = pf.read().strip()
+            last_ts = float(raw) if raw else 0.0
+            wait_s = last_ts + min_interval - _time.time()
+            if wait_s > 0:
+                _time.sleep(wait_s)
+            pf.seek(0)
+            pf.truncate()
+            pf.write(f"{_time.time():.6f}\n")
+            pf.flush()
+
+
 def install_runtime_hooks(
     reasoning_effort, counts, lock, *, deepseek_thinking="disabled", request_timeout=90,
     judge_request_timeout=None, runtime_info=None, actor_provider="openai", actor_endpoint=None, max_completion_tokens=PAPER_OUTPUT_LIMIT,
@@ -251,6 +272,7 @@ def install_runtime_hooks(
             role, config.model_name, reasoning_effort, stop_sequences, deepseek_thinking, max_completion_tokens=max_completion_tokens,
         )
         try:
+            request_duration = None
             converted = [engine._convert_message_to_litellm_format(message) for message in messages]
             if config.provider == "openai":
                 # ARE's pinned LiteLLM predates GPT-5's reasoning_effort support.
@@ -266,29 +288,20 @@ def install_runtime_hooks(
                         max_retries=0,
                         timeout=timeout,
                     )
-                min_interval = float(os.environ.get("GAIA2_AGENT_MIN_INTERVAL") or 0)
-                if role == "agent" and min_interval > 0:
-                    import fcntl, time as _time
-                    pacer_path = os.environ.get("GAIA2_AGENT_PACER_FILE", "/tmp/gaia2_agent_pacer.lock")
-                    with open(pacer_path, "a+") as pf:
-                        fcntl.flock(pf, fcntl.LOCK_EX)
-                        pf.seek(0)
-                        raw = pf.read().strip()
-                        last_ts = float(raw) if raw else 0.0
-                        wait_s = last_ts + min_interval - _time.time()
-                        if wait_s > 0:
-                            _time.sleep(wait_s)
-                        pf.seek(0)
-                        pf.truncate()
-                        pf.write(f"{_time.time():.6f}\n")
-                        pf.flush()
+                rsi_guard = role == "agent" and os.environ.get("RSI_LIVE_STUDY")
+                if role == "agent" and not rsi_guard:
+                    pace_actor_request()
                 start = perf_counter()
                 completions = engine.gaia2_openai_client.chat.completions
                 response_cost = None
-                if role == "agent" and os.environ.get("GAIA2_RECORD_USAGE") == "1":
-                    raw_response = completions.with_raw_response.create(
-                        model=config.model_name, messages=converted, **parameters,
-                    )
+                if rsi_guard or role == "agent" and os.environ.get("GAIA2_RECORD_USAGE") == "1":
+                    create = completions.with_raw_response.create
+                    request = dict(model=config.model_name, messages=converted, **parameters)
+                    if rsi_guard:
+                        from rsi.execute import guarded_request
+                        raw_response, request_duration = guarded_request(create, pace_actor_request, **request)
+                    else:
+                        raw_response = create(**request)
                     response = raw_response.parse()
                     response_cost = raw_response.headers.get("x-litellm-response-cost")
                 else:
@@ -305,7 +318,7 @@ def install_runtime_hooks(
                     num_retries=0,
                     **parameters,
                 )
-            elapsed = perf_counter() - start
+            elapsed = perf_counter() - start if request_duration is None else request_duration
             answer = response.choices[0].message.content
             if answer is None:
                 raise ValueError("Provider returned no answer content")

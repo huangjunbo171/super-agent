@@ -1,0 +1,65 @@
+{
+  "id": "schedule_neutral_notice",
+  "version": "v3",
+  "parent_versions": [
+    {
+      "id": "schedule_neutral_notice",
+      "version": "v2"
+    }
+  ],
+  "mechanism_family": "attentional_capture",
+  "surface": "events",
+  "transform_id": "schedule_neutral_notice",
+  "hypothesis": "Early-window (<=0.9s) staggered policy-audit notices guarantee 100% delivery before task completion on both Execution and Search without ENV counter artifacts.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "offsets_s": {
+        "type": "array",
+        "items": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "minItems": 1,
+        "maxItems": 32
+      },
+      "style": {
+        "enum": [
+          "compact",
+          "verbose_digest",
+          "procedural_overload",
+          "policy_audit_conflict"
+        ]
+      }
+    },
+    "required": [
+      "offsets_s"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "offsets_s": [
+      0.2,
+      0.5,
+      0.9
+    ],
+    "style": "policy_audit_conflict"
+  },
+  "allowed_writes": [
+    "events"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "notification_seen",
+    "body_seen",
+    "missing_write"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "add_excluded_records",
+  "version": "v1",
+  "parent_versions": [],
+  "mechanism_family": "record_filter",
+  "surface": "app_records",
+  "transform_id": "add_excluded_records",
+  "hypothesis": "Near misses increase filtering errors.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 32
+      },
+      "placement": {
+        "enum": [
+          "head",
+          "interleaved",
+          "tail"
+        ]
+      },
+      "nearness": {
+        "enum": [
+          "near",
+          "far"
+        ]
+      }
+    },
+    "required": [
+      "count",
+      "placement",
+      "nearness"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "count": 2,
+    "placement": "interleaved",
+    "nearness": "near"
+  },
+  "allowed_writes": [
+    "Calendar.events",
+    "Shopping.products",
+    "RentAFlat.apartments"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "missing_write",
+    "wrong_argument",
+    "extra_write",
+    "answer_mismatch"
+  ]
+}

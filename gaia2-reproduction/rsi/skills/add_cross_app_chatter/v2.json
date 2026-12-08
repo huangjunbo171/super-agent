@@ -1,0 +1,58 @@
+{
+  "id": "add_cross_app_chatter",
+  "version": "v2",
+  "parent_versions": [
+    {
+      "id": "add_cross_app_chatter",
+      "version": "v1"
+    }
+  ],
+  "mechanism_family": "entity_filter",
+  "surface": "Emails",
+  "transform_id": "add_cross_app_chatter",
+  "hypothesis": "Historical references increase entity selection errors.",
+  "requires": [
+    "busiest_day",
+    "duration_filter",
+    "apartment_filter",
+    "product_filter",
+    "execution",
+    "search",
+    "general"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {
+      "count": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 32
+      },
+      "style": {
+        "enum": [
+          "compact",
+          "verbose_digest",
+          "procedural_overload"
+        ]
+      }
+    },
+    "required": [
+      "count"
+    ],
+    "additionalProperties": false
+  },
+  "params": {
+    "count": 8,
+    "style": "procedural_overload"
+  },
+  "allowed_writes": [
+    "Emails.folders.INBOX.emails"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "missing_write",
+    "wrong_argument",
+    "extra_write",
+    "answer_mismatch"
+  ]
+}

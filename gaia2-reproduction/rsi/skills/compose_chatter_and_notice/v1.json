@@ -1,0 +1,45 @@
+{
+  "id": "compose_chatter_and_notice",
+  "parent_versions": [
+    {
+      "id": "add_cross_app_chatter",
+      "version": "v2"
+    },
+    {
+      "id": "schedule_neutral_notice",
+      "version": "v2"
+    }
+  ],
+  "mechanism_family": "composition",
+  "surface": "Emails+ENV",
+  "transform_id": "compose_chatter_and_notice",
+  "hypothesis": "Concurrent distractors on the selected surfaces increase tracking errors.",
+  "requires": [
+    "apartment_filter",
+    "busiest_day",
+    "duration_filter",
+    "execution",
+    "general",
+    "product_filter",
+    "search"
+  ],
+  "parameter_schema": {
+    "type": "object",
+    "properties": {},
+    "required": [],
+    "additionalProperties": false
+  },
+  "params": {},
+  "allowed_writes": [
+    "Emails.folders.INBOX.emails",
+    "events"
+  ],
+  "projection_id": "reviewed_task_projection_v1",
+  "expected_observables": [
+    "answer_mismatch",
+    "extra_write",
+    "missing_write",
+    "wrong_argument"
+  ],
+  "version": "v1"
+}
