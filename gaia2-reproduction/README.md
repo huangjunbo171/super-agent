@@ -87,3 +87,26 @@ OpenAI 兼容 Agent 使用进程环境变量 `OPENAI_API_KEY`，服务地址由 
 `run_react.py` 对 ARE 推理传输增加了计时、参数、200 步上限及错误记录。当前裁判请求明确使用 temperature 0，并会规范化 `[[true]]`／`[[false]]` 标记大小写；这些兼容处理仍须在正式原始组验收中与官方路径逐项对齐。本仓库没有宣称与原论文设置完全一致。
 
 原 Llama 服务的准备步骤见 [deployment/llama_judge/README.md](deployment/llama_judge/README.md)。论文、数据与依赖来源：[GAIA2](https://arxiv.org/html/2602.11964v1)、[ARE](https://github.com/facebookresearch/meta-agents-research-environments)、[ERL](https://arxiv.org/html/2603.24639v2#A2)。
+
+## JJ 上的 RSI 超时恢复
+
+第 15 轮起，JJ 的 `run_series.py` 通过 [rsi_recovery.py](rsi_recovery.py) 调度冻结的 `execute.live`。每个计划单元对应一道题、一个条件和一次重复。DeepSeek 请求超时、连接中断或限流时，调度器将缺分尝试移到本轮的 `attempts/<run_id>/<序号>/`，保留原始轨迹、费用与重试原因。已启动的其他单元可以收尾。恢复时用同一份场景从头运行挂起单元，已写入 `episodes.jsonl` 的单元保持原结果。
+
+恢复前查询 USTC 的 `/key/info`。首次退避 30 秒，连续等待时最长每 5 分钟查一次。日额度、3 小时额度、12 小时额度和本地各项剩余预算都能覆盖一次请求的最高预留时恢复，按可用额度开启并发。供应商重置日额度后，实验仍沿用原有累计支出。超时请求的潜在费用按单次最高预留单独记录，遇到账单异常或遗留的在途预留时暂停核对。
+
+跨轮调用时，父进程持有 `campaign.lock`，传入预检和全部已结束轮次的目录。试运行传入首个配对块，随后传入全矩阵。控制器从已完成的单元中去重。
+
+```python
+import rsi_recovery
+from rsi import plan
+
+rsi_recovery.run(
+    study,
+    cells=plan.matrix(study),
+    previous=previous_studies,
+    workers=3,
+    ceiling={"study": 24, "3h": 30, "12h": 70, "lifetime": 100},
+)
+```
+
+`waiting.json` 保存等待原因和下次查询时刻。`retry.json` 保存每次暂停的时间、保守预留与最早恢复时刻。运行 `python -m unittest test_rsi_recovery` 可离线验证余额重置、并发收尾、按单元恢复和跨轮预算。
