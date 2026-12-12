@@ -119,6 +119,12 @@ def plan(study, split, skills, seed, design="paired", max_pairs=48):
             rewarded[k].update(sid for hits in s["recurrences"].values() for sid, _ in hits)
         uses = Counter({k: len(v) for k, v in voted.items()})
         rewards = Counter({k: len(v) for k, v in rewarded.items()})
+        # A parent selected alone can block every child that shares its control block.
+        # Give each new discovery version one opportunity before repeating old blocks.
+        scheduled = {
+            (row["skill_id"], row["version"])
+            for frozen in prior for row in frozen["matrix"] if row["arm"] == "discovery"
+        }
         hold = max(1, max_pairs // 4) if max_pairs >= 4 else 0
         for arm, limit in [("discovery", max_pairs - hold), ("confirmation", hold)]:
             pool = [
@@ -135,7 +141,7 @@ def plan(study, split, skills, seed, design="paired", max_pairs=48):
             picked = set()
             while pool and limit:
 
-                def rank(item):
+                def rank(item, arm=arm, coverage=coverage):
                     s, k = item
                     niche = (inventory[k]["mechanism_family"], s["capability"], inventory[k]["surface"])
                     count = uses[k] + 1
@@ -144,7 +150,8 @@ def plan(study, split, skills, seed, design="paired", max_pairs=48):
                         if arm == "discovery"
                         else 0
                     )
-                    return (-coverage[s["family"]], -coverage[niche], ucb)
+                    new_version = bool(prior) and arm == "discovery" and k not in scheduled
+                    return (new_version, -coverage[s["family"]], -coverage[niche], ucb)
 
                 s, k = max(pool, key=rank)
                 pool.remove((s, k))
@@ -160,6 +167,8 @@ def plan(study, split, skills, seed, design="paired", max_pairs=48):
                 if cost > limit or picked & votes:
                     continue
                 picked.update(votes)
+                if arm == "discovery":
+                    scheduled.update((sid, version) for _, sid, version in votes)
                 limit -= cost
                 coverage[s["family"]] += 1
                 coverage[skill["mechanism_family"], s["capability"], skill["surface"]] += 1
