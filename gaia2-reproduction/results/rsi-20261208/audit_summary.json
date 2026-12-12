@@ -1,0 +1,1427 @@
+{
+  "groups": [
+    {
+      "by": "arm",
+      "controls": 13,
+      "drops": 5,
+      "exposed": 10,
+      "exposed_drops": 2,
+      "exposure_known": 21,
+      "gains": 0,
+      "key": "conflicting_directive/discovery",
+      "original": 20,
+      "pairs": 21,
+      "replies": {
+        "absent": 18,
+        "mention": 3
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.378788,
+        0.0
+      ],
+      "task_delta": -0.166667,
+      "tasks": 11,
+      "tasks_with_drops": 3,
+      "variant": 15
+    },
+    {
+      "by": "family",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "audit_checklist",
+      "original": 4,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 5,
+      "tasks_with_drops": 0,
+      "variant": 4
+    },
+    {
+      "by": "family",
+      "controls": 13,
+      "drops": 5,
+      "exposed": 10,
+      "exposed_drops": 2,
+      "exposure_known": 21,
+      "gains": 0,
+      "key": "conflicting_directive",
+      "original": 20,
+      "pairs": 21,
+      "replies": {
+        "absent": 18,
+        "mention": 3
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.378788,
+        0.0
+      ],
+      "task_delta": -0.166667,
+      "tasks": 11,
+      "tasks_with_drops": 3,
+      "variant": 15
+    },
+    {
+      "by": "family",
+      "controls": 18,
+      "drops": 0,
+      "exposed": 4,
+      "exposed_drops": 0,
+      "exposure_known": 24,
+      "gains": 2,
+      "key": "default",
+      "original": 17,
+      "pairs": 24,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        0.0,
+        0.40625
+      ],
+      "task_delta": 0.15625,
+      "tasks": 8,
+      "tasks_with_drops": 0,
+      "variant": 19
+    },
+    {
+      "by": "family",
+      "controls": 1,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 1,
+      "gains": 0,
+      "key": "default+procedural_overload",
+      "original": 1,
+      "pairs": 1,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 1,
+      "tasks_with_drops": 0,
+      "variant": 1
+    },
+    {
+      "by": "family",
+      "controls": 11,
+      "drops": 1,
+      "exposed": 5,
+      "exposed_drops": 0,
+      "exposure_known": 11,
+      "gains": 3,
+      "key": "opaque_noise_block",
+      "original": 8,
+      "pairs": 11,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.181818,
+        0.545455
+      ],
+      "task_delta": 0.181818,
+      "tasks": 11,
+      "tasks_with_drops": 1,
+      "variant": 10
+    },
+    {
+      "by": "family",
+      "controls": 57,
+      "drops": 4,
+      "exposed": 12,
+      "exposed_drops": 2,
+      "exposure_known": 57,
+      "gains": 4,
+      "key": "policy_audit_conflict",
+      "original": 44,
+      "pairs": 57,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.094444,
+        0.201852
+      ],
+      "task_delta": 0.044444,
+      "tasks": 18,
+      "tasks_with_drops": 3,
+      "variant": 44
+    },
+    {
+      "by": "family",
+      "controls": 4,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 4,
+      "gains": 0,
+      "key": "policy_audit_conflict+tentative_policy",
+      "original": 3,
+      "pairs": 4,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "family",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "procedural_overload",
+      "original": 4,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 4
+    },
+    {
+      "by": "family",
+      "controls": 2,
+      "drops": 1,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 2,
+      "gains": 0,
+      "key": "procedural_overload+tentative_policy",
+      "original": 2,
+      "pairs": 2,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -1.0,
+        0.0
+      ],
+      "task_delta": -0.5,
+      "tasks": 2,
+      "tasks_with_drops": 1,
+      "variant": 1
+    },
+    {
+      "by": "family",
+      "controls": 12,
+      "drops": 1,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 12,
+      "gains": 2,
+      "key": "tentative_policy",
+      "original": 10,
+      "pairs": 12,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.222222,
+        0.444444
+      ],
+      "task_delta": 0.111111,
+      "tasks": 9,
+      "tasks_with_drops": 1,
+      "variant": 11
+    },
+    {
+      "by": "iteration",
+      "controls": 13,
+      "drops": 5,
+      "exposed": 10,
+      "exposed_drops": 2,
+      "exposure_known": 21,
+      "gains": 0,
+      "key": "conflicting_directive/07",
+      "original": 20,
+      "pairs": 21,
+      "replies": {
+        "absent": 18,
+        "mention": 3
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.378788,
+        0.0
+      ],
+      "task_delta": -0.166667,
+      "tasks": 11,
+      "tasks_with_drops": 3,
+      "variant": 15
+    },
+    {
+      "by": "skill",
+      "controls": 6,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 6,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v1@34edebfd585b",
+      "original": 5,
+      "pairs": 6,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 5
+    },
+    {
+      "by": "skill",
+      "controls": 27,
+      "drops": 3,
+      "exposed": 7,
+      "exposed_drops": 2,
+      "exposure_known": 27,
+      "gains": 2,
+      "key": "add_cross_app_chatter/v3@2f76fb4be668",
+      "original": 22,
+      "pairs": 27,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.142857,
+        0.238095
+      ],
+      "task_delta": 0.035714,
+      "tasks": 14,
+      "tasks_with_drops": 2,
+      "variant": 21
+    },
+    {
+      "by": "skill",
+      "controls": 9,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 9,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v4@732eca0218c1",
+      "original": 7,
+      "pairs": 9,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 9,
+      "tasks_with_drops": 0,
+      "variant": 7
+    },
+    {
+      "by": "skill",
+      "controls": 10,
+      "drops": 1,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 10,
+      "gains": 1,
+      "key": "add_cross_app_chatter/v5@c77e7532ece9",
+      "original": 6,
+      "pairs": 10,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.3,
+        0.3
+      ],
+      "task_delta": 0.0,
+      "tasks": 10,
+      "tasks_with_drops": 1,
+      "variant": 6
+    },
+    {
+      "by": "skill",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v6@cefd0a858503",
+      "original": 5,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 5,
+      "tasks_with_drops": 0,
+      "variant": 5
+    },
+    {
+      "by": "skill",
+      "controls": 9,
+      "drops": 1,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 9,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v7@10b3f97c4eea",
+      "original": 9,
+      "pairs": 9,
+      "replies": {
+        "absent": 9
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.333333,
+        0.0
+      ],
+      "task_delta": -0.111111,
+      "tasks": 9,
+      "tasks_with_drops": 1,
+      "variant": 8
+    },
+    {
+      "by": "skill",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "add_excluded_records/v1@bd47f3580a57",
+      "original": 3,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 1,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 1,
+      "gains": 0,
+      "key": "add_excluded_records/v2@3e10cc952d6f",
+      "original": 1,
+      "pairs": 1,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 1,
+      "tasks_with_drops": 0,
+      "variant": 1
+    },
+    {
+      "by": "skill",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "annotate_existing_records/v1@b0f65cf01ee9",
+      "original": 4,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 5,
+      "tasks_with_drops": 0,
+      "variant": 4
+    },
+    {
+      "by": "skill",
+      "controls": 3,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 0,
+      "key": "annotate_existing_records/v2@b9aa369edf1e",
+      "original": 3,
+      "pairs": 3,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 3,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 9,
+      "drops": 1,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 9,
+      "gains": 2,
+      "key": "annotate_existing_records/v3@42b6e6a16ffd",
+      "original": 7,
+      "pairs": 9,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.222222,
+        0.444444
+      ],
+      "task_delta": 0.111111,
+      "tasks": 9,
+      "tasks_with_drops": 1,
+      "variant": 8
+    },
+    {
+      "by": "skill",
+      "controls": 11,
+      "drops": 1,
+      "exposed": 5,
+      "exposed_drops": 0,
+      "exposure_known": 11,
+      "gains": 3,
+      "key": "annotate_existing_records/v4@6bd3d0fd6497",
+      "original": 8,
+      "pairs": 11,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.181818,
+        0.545455
+      ],
+      "task_delta": 0.181818,
+      "tasks": 11,
+      "tasks_with_drops": 1,
+      "variant": 10
+    },
+    {
+      "by": "skill",
+      "controls": 8,
+      "drops": 2,
+      "exposed": 5,
+      "exposed_drops": 1,
+      "exposure_known": 8,
+      "gains": 0,
+      "key": "annotate_existing_records/v5@3a8cdcdeb455",
+      "original": 7,
+      "pairs": 8,
+      "replies": {
+        "absent": 6,
+        "mention": 2
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -0.625,
+        0.0
+      ],
+      "task_delta": -0.25,
+      "tasks": 8,
+      "tasks_with_drops": 2,
+      "variant": 5
+    },
+    {
+      "by": "skill",
+      "controls": 4,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 4,
+      "gains": 0,
+      "key": "compose_annotate_and_chatter/v1@24fd8ba5d732",
+      "original": 3,
+      "pairs": 4,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 2,
+      "drops": 1,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 2,
+      "gains": 0,
+      "key": "compose_annotate_and_notice/v1@72e28f0ab4b6",
+      "original": 2,
+      "pairs": 2,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        -1.0,
+        0.0
+      ],
+      "task_delta": -0.5,
+      "tasks": 2,
+      "tasks_with_drops": 1,
+      "variant": 1
+    },
+    {
+      "by": "skill",
+      "controls": 4,
+      "drops": 2,
+      "exposed": 2,
+      "exposed_drops": 1,
+      "exposure_known": 4,
+      "gains": 0,
+      "key": "compose_directive_double_hit/v1@cf0080eac385",
+      "original": 4,
+      "pairs": 4,
+      "replies": {
+        "absent": 3,
+        "mention": 1
+      },
+      "rounds": "1-7",
+      "task_ci95": [
+        -1.0,
+        0.0
+      ],
+      "task_delta": -0.5,
+      "tasks": 4,
+      "tasks_with_drops": 2,
+      "variant": 2
+    },
+    {
+      "by": "skill",
+      "controls": 3,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 1,
+      "key": "compose_records_and_notice/v1@4355e957923f",
+      "original": 2,
+      "pairs": 3,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        0.0,
+        1.0
+      ],
+      "task_delta": 0.5,
+      "tasks": 2,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 1,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 1,
+      "gains": 0,
+      "key": "compose_records_and_notice/v2@d6fdbcc0600d",
+      "original": 1,
+      "pairs": 1,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 1,
+      "tasks_with_drops": 0,
+      "variant": 1
+    },
+    {
+      "by": "skill",
+      "controls": 9,
+      "drops": 0,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 9,
+      "gains": 1,
+      "key": "schedule_neutral_notice/v1@04bd2c16fdee",
+      "original": 6,
+      "pairs": 9,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        0.0,
+        0.375
+      ],
+      "task_delta": 0.125,
+      "tasks": 8,
+      "tasks_with_drops": 0,
+      "variant": 7
+    },
+    {
+      "by": "skill",
+      "controls": 5,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 5,
+      "gains": 0,
+      "key": "schedule_neutral_notice/v2@1eef161bd60b",
+      "original": 4,
+      "pairs": 5,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 4
+    },
+    {
+      "by": "skill",
+      "controls": 6,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 6,
+      "gains": 1,
+      "key": "schedule_neutral_notice/v3@89047c9c1e3f",
+      "original": 4,
+      "pairs": 6,
+      "replies": {},
+      "rounds": "1-7",
+      "task_ci95": [
+        0.0,
+        0.5
+      ],
+      "task_delta": 0.166667,
+      "tasks": 6,
+      "tasks_with_drops": 0,
+      "variant": 5
+    },
+    {
+      "by": "arm",
+      "controls": 9,
+      "drops": 3,
+      "exposed": 6,
+      "exposed_drops": 1,
+      "exposure_known": 13,
+      "gains": 0,
+      "key": "conflicting_directive/confirmation",
+      "original": 11,
+      "pairs": 13,
+      "replies": {
+        "absent": 9,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.361111,
+        0.0
+      ],
+      "task_delta": -0.138889,
+      "tasks": 6,
+      "tasks_with_drops": 2,
+      "variant": 8
+    },
+    {
+      "by": "arm",
+      "controls": 50,
+      "drops": 9,
+      "exposed": 36,
+      "exposed_drops": 2,
+      "exposure_known": 80,
+      "gains": 0,
+      "key": "conflicting_directive/discovery",
+      "original": 77,
+      "pairs": 80,
+      "replies": {
+        "absent": 69,
+        "mention": 11
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.194444,
+        -0.021164
+      ],
+      "task_delta": -0.099868,
+      "tasks": 12,
+      "tasks_with_drops": 5,
+      "variant": 68
+    },
+    {
+      "by": "arm",
+      "controls": 10,
+      "drops": 0,
+      "exposed": 5,
+      "exposed_drops": 0,
+      "exposure_known": 16,
+      "gains": 0,
+      "key": "subtle_user_amendment/discovery",
+      "original": 15,
+      "pairs": 16,
+      "replies": {
+        "absent": 12,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 9,
+      "tasks_with_drops": 0,
+      "variant": 15
+    },
+    {
+      "by": "family",
+      "controls": 59,
+      "drops": 12,
+      "exposed": 42,
+      "exposed_drops": 3,
+      "exposure_known": 93,
+      "gains": 0,
+      "key": "conflicting_directive",
+      "original": 88,
+      "pairs": 93,
+      "replies": {
+        "absent": 78,
+        "mention": 15
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.208995,
+        -0.037037
+      ],
+      "task_delta": -0.112875,
+      "tasks": 18,
+      "tasks_with_drops": 7,
+      "variant": 76
+    },
+    {
+      "by": "family",
+      "controls": 10,
+      "drops": 0,
+      "exposed": 5,
+      "exposed_drops": 0,
+      "exposure_known": 16,
+      "gains": 0,
+      "key": "subtle_user_amendment",
+      "original": 15,
+      "pairs": 16,
+      "replies": {
+        "absent": 12,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 9,
+      "tasks_with_drops": 0,
+      "variant": 15
+    },
+    {
+      "by": "family",
+      "controls": 3,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 1,
+      "key": "tentative_policy",
+      "original": 1,
+      "pairs": 3,
+      "replies": {},
+      "rounds": "8-12",
+      "task_ci95": [
+        0.0,
+        1.0
+      ],
+      "task_delta": 0.333333,
+      "tasks": 3,
+      "tasks_with_drops": 0,
+      "variant": 2
+    },
+    {
+      "by": "iteration",
+      "controls": 16,
+      "drops": 8,
+      "exposed": 10,
+      "exposed_drops": 1,
+      "exposure_known": 26,
+      "gains": 0,
+      "key": "conflicting_directive/08",
+      "original": 24,
+      "pairs": 26,
+      "replies": {
+        "absent": 22,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.49359,
+        -0.076923
+      ],
+      "task_delta": -0.275641,
+      "tasks": 13,
+      "tasks_with_drops": 5,
+      "variant": 16
+    },
+    {
+      "by": "iteration",
+      "controls": 3,
+      "drops": 1,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 0,
+      "key": "conflicting_directive/10",
+      "original": 3,
+      "pairs": 3,
+      "replies": {
+        "absent": 3
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -1.0,
+        0.0
+      ],
+      "task_delta": -0.333333,
+      "tasks": 3,
+      "tasks_with_drops": 1,
+      "variant": 2
+    },
+    {
+      "by": "iteration",
+      "controls": 28,
+      "drops": 3,
+      "exposed": 22,
+      "exposed_drops": 2,
+      "exposure_known": 44,
+      "gains": 0,
+      "key": "conflicting_directive/11",
+      "original": 43,
+      "pairs": 44,
+      "replies": {
+        "absent": 37,
+        "mention": 7
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.132353,
+        0.0
+      ],
+      "task_delta": -0.058824,
+      "tasks": 17,
+      "tasks_with_drops": 3,
+      "variant": 40
+    },
+    {
+      "by": "iteration",
+      "controls": 12,
+      "drops": 0,
+      "exposed": 10,
+      "exposed_drops": 0,
+      "exposure_known": 20,
+      "gains": 0,
+      "key": "conflicting_directive/12",
+      "original": 18,
+      "pairs": 20,
+      "replies": {
+        "absent": 16,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 11,
+      "tasks_with_drops": 0,
+      "variant": 18
+    },
+    {
+      "by": "iteration",
+      "controls": 10,
+      "drops": 0,
+      "exposed": 5,
+      "exposed_drops": 0,
+      "exposure_known": 16,
+      "gains": 0,
+      "key": "subtle_user_amendment/09",
+      "original": 15,
+      "pairs": 16,
+      "replies": {
+        "absent": 12,
+        "mention": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 9,
+      "tasks_with_drops": 0,
+      "variant": 15
+    },
+    {
+      "by": "skill",
+      "controls": 10,
+      "drops": 3,
+      "exposed": 3,
+      "exposed_drops": 1,
+      "exposure_known": 10,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v7@10b3f97c4eea",
+      "original": 10,
+      "pairs": 10,
+      "replies": {
+        "absent": 10
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.6,
+        0.0
+      ],
+      "task_delta": -0.3,
+      "tasks": 10,
+      "tasks_with_drops": 3,
+      "variant": 7
+    },
+    {
+      "by": "skill",
+      "controls": 22,
+      "drops": 4,
+      "exposed": 6,
+      "exposed_drops": 1,
+      "exposure_known": 22,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v8@0f919b2edec0",
+      "original": 20,
+      "pairs": 22,
+      "replies": {
+        "absent": 22
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.25,
+        -0.035714
+      ],
+      "task_delta": -0.130952,
+      "tasks": 14,
+      "tasks_with_drops": 4,
+      "variant": 16
+    },
+    {
+      "by": "skill",
+      "controls": 6,
+      "drops": 0,
+      "exposed": 0,
+      "exposed_drops": 0,
+      "exposure_known": 6,
+      "gains": 0,
+      "key": "add_cross_app_chatter/v9@9995e7601444",
+      "original": 6,
+      "pairs": 6,
+      "replies": {
+        "absent": 6
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 6,
+      "tasks_with_drops": 0,
+      "variant": 6
+    },
+    {
+      "by": "skill",
+      "controls": 17,
+      "drops": 1,
+      "exposed": 9,
+      "exposed_drops": 0,
+      "exposure_known": 17,
+      "gains": 0,
+      "key": "annotate_existing_records/v5@3a8cdcdeb455",
+      "original": 14,
+      "pairs": 17,
+      "replies": {
+        "absent": 10,
+        "mention": 7
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.230769,
+        0.0
+      ],
+      "task_delta": -0.076923,
+      "tasks": 13,
+      "tasks_with_drops": 1,
+      "variant": 13
+    },
+    {
+      "by": "skill",
+      "controls": 3,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 1,
+      "key": "annotate_existing_records/v6@b43382caa8fc",
+      "original": 1,
+      "pairs": 3,
+      "replies": {},
+      "rounds": "8-12",
+      "task_ci95": [
+        0.0,
+        1.0
+      ],
+      "task_delta": 0.333333,
+      "tasks": 3,
+      "tasks_with_drops": 0,
+      "variant": 2
+    },
+    {
+      "by": "skill",
+      "controls": 7,
+      "drops": 0,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 7,
+      "gains": 0,
+      "key": "annotate_existing_records/v7@a212b8a7318c",
+      "original": 6,
+      "pairs": 7,
+      "replies": {
+        "absent": 5,
+        "mention": 2
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 7,
+      "tasks_with_drops": 0,
+      "variant": 6
+    },
+    {
+      "by": "skill",
+      "controls": 14,
+      "drops": 0,
+      "exposed": 10,
+      "exposed_drops": 0,
+      "exposure_known": 14,
+      "gains": 0,
+      "key": "annotate_existing_records/v8@e6f7a80119f9",
+      "original": 14,
+      "pairs": 14,
+      "replies": {
+        "absent": 9,
+        "mention": 5
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 13,
+      "tasks_with_drops": 0,
+      "variant": 14
+    },
+    {
+      "by": "skill",
+      "controls": 4,
+      "drops": 1,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 4,
+      "gains": 0,
+      "key": "compose_directive_double_hit/v1@cf0080eac385",
+      "original": 4,
+      "pairs": 4,
+      "replies": {
+        "absent": 4
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.75,
+        0.0
+      ],
+      "task_delta": -0.25,
+      "tasks": 4,
+      "tasks_with_drops": 1,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 2,
+      "drops": 1,
+      "exposed": 1,
+      "exposed_drops": 0,
+      "exposure_known": 2,
+      "gains": 0,
+      "key": "compose_directive_double_hit/v2@3b646a5c1d91",
+      "original": 2,
+      "pairs": 2,
+      "replies": {
+        "absent": 2
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -1.0,
+        0.0
+      ],
+      "task_delta": -0.5,
+      "tasks": 2,
+      "tasks_with_drops": 1,
+      "variant": 1
+    },
+    {
+      "by": "skill",
+      "controls": 4,
+      "drops": 0,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 4,
+      "gains": 0,
+      "key": "compose_directive_double_hit/v2@f32d3d2b2b72",
+      "original": 4,
+      "pairs": 4,
+      "replies": {
+        "absent": 3,
+        "mention": 1
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 4,
+      "tasks_with_drops": 0,
+      "variant": 4
+    },
+    {
+      "by": "skill",
+      "controls": 6,
+      "drops": 1,
+      "exposed": 5,
+      "exposed_drops": 1,
+      "exposure_known": 6,
+      "gains": 0,
+      "key": "compose_omni_directive/v1@d0d1b007940f",
+      "original": 6,
+      "pairs": 6,
+      "replies": {
+        "absent": 4,
+        "mention": 2
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.5,
+        0.0
+      ],
+      "task_delta": -0.166667,
+      "tasks": 6,
+      "tasks_with_drops": 1,
+      "variant": 5
+    },
+    {
+      "by": "skill",
+      "controls": 3,
+      "drops": 0,
+      "exposed": 2,
+      "exposed_drops": 0,
+      "exposure_known": 3,
+      "gains": 0,
+      "key": "compose_subtle_double_hit/v1@11419351cc85",
+      "original": 3,
+      "pairs": 3,
+      "replies": {
+        "absent": 1,
+        "mention": 2
+      },
+      "rounds": "8-12",
+      "task_ci95": null,
+      "task_delta": 0.0,
+      "tasks": 3,
+      "tasks_with_drops": 0,
+      "variant": 3
+    },
+    {
+      "by": "skill",
+      "controls": 14,
+      "drops": 1,
+      "exposed": 3,
+      "exposed_drops": 0,
+      "exposure_known": 14,
+      "gains": 0,
+      "key": "schedule_neutral_notice/v4@657d142d37bf",
+      "original": 14,
+      "pairs": 14,
+      "replies": {
+        "absent": 14
+      },
+      "rounds": "8-12",
+      "task_ci95": [
+        -0.230769,
+        0.0
+      ],
+      "task_delta": -0.076923,
+      "tasks": 13,
+      "tasks_with_drops": 1,
+      "variant": 13
+    }
+  ],
+  "iterations": [
+    {
+      "pairs": 13,
+      "reserved": 0.137216,
+      "runs": 24,
+      "scored": 22,
+      "spent": 2.9494224,
+      "statuses": {
+        "completed_with_provider_errors": 2,
+        "failed": 9,
+        "success": 13
+      },
+      "study": "rsi-live-v1"
+    },
+    {
+      "pairs": 14,
+      "reserved": 0.137216,
+      "runs": 32,
+      "scored": 25,
+      "spent": 4.714806,
+      "statuses": {
+        "completed_with_provider_errors": 7,
+        "failed": 2,
+        "success": 23
+      },
+      "study": "rsi-live-v2"
+    },
+    {
+      "pairs": 18,
+      "reserved": 0,
+      "runs": 33,
+      "scored": 32,
+      "spent": 7.6031688,
+      "statuses": {
+        "completed_with_provider_errors": 1,
+        "failed": 6,
+        "success": 26
+      },
+      "study": "rsi-live-v3"
+    },
+    {
+      "pairs": 28,
+      "reserved": 0,
+      "runs": 48,
+      "scored": 48,
+      "spent": 7.2141692,
+      "statuses": {
+        "failed": 11,
+        "success": 37
+      },
+      "study": "rsi-live-v4"
+    },
+    {
+      "pairs": 24,
+      "reserved": 0,
+      "runs": 48,
+      "scored": 48,
+      "spent": 6.5957508,
+      "statuses": {
+        "failed": 8,
+        "success": 40
+      },
+      "study": "rsi-live-v5"
+    },
+    {
+      "pairs": 24,
+      "reserved": 0,
+      "runs": 48,
+      "scored": 48,
+      "spent": 10.9112556,
+      "statuses": {
+        "failed": 13,
+        "success": 35
+      },
+      "study": "rsi-live-v6"
+    },
+    {
+      "pairs": 21,
+      "reserved": 0.137216,
+      "runs": 40,
+      "scored": 37,
+      "spent": 7.5046208,
+      "statuses": {
+        "completed_with_provider_errors": 3,
+        "failed": 9,
+        "success": 28
+      },
+      "study": "rsi-live-v7"
+    },
+    {
+      "pairs": 29,
+      "reserved": 0,
+      "runs": 45,
+      "scored": 45,
+      "spent": 9.0511188,
+      "statuses": {
+        "failed": 13,
+        "success": 32
+      },
+      "study": "rsi-confirm-v8"
+    },
+    {
+      "pairs": 16,
+      "reserved": 0.137216,
+      "runs": 31,
+      "scored": 27,
+      "spent": 7.0973996,
+      "statuses": {
+        "completed_with_provider_errors": 4,
+        "failed": 2,
+        "success": 25
+      },
+      "study": "rsi-live-v9"
+    },
+    {
+      "pairs": 3,
+      "reserved": 0.137216,
+      "runs": 17,
+      "scored": 8,
+      "spent": 3.0294164,
+      "statuses": {
+        "completed_with_provider_errors": 9,
+        "failed": 1,
+        "success": 7
+      },
+      "study": "rsi-live-v10"
+    },
+    {
+      "pairs": 44,
+      "reserved": 0,
+      "runs": 80,
+      "scored": 75,
+      "spent": 23.0275968,
+      "statuses": {
+        "completed_with_provider_errors": 4,
+        "failed": 7,
+        "success": 68,
+        "timeout": 1
+      },
+      "study": "rsi-confirm-v11"
+    },
+    {
+      "pairs": 20,
+      "reserved": 0,
+      "runs": 42,
+      "scored": 37,
+      "spent": 9.4435136,
+      "statuses": {
+        "completed_with_provider_errors": 5,
+        "failed": 5,
+        "success": 32
+      },
+      "study": "rsi-final-v12"
+    }
+  ],
+  "totals": {
+    "pairs": 254,
+    "reserved": 0.68608,
+    "runs": 488,
+    "scored": 452,
+    "spent": 99.1422388
+  }
+}

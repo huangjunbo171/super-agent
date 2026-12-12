@@ -13,7 +13,7 @@ GAIA2 基础复现工具与抗干扰实验计划。代码位于 [gaia2-reproduct
 | 参考动作结构检查、公开轨迹统计与原生回放 | [audit_cases.py](gaia2-reproduction/audit_cases.py)、[porchestra.py](gaia2-reproduction/porchestra.py)、[replay_time_oracles.py](gaia2-reproduction/replay_time_oracles.py) |
 | Llama 裁判部署预检与命令模板 | [部署说明](gaia2-reproduction/deployment/llama_judge/README.md) |
 
-这是基于 ARE 1.2.0 的独立复现工具。ERL 部分依据公开协议重实现，不是作者原始代码；当前 ReAct 入口不包含论文的 Parallel TC。干扰生成、变体审核和完整四组实验仍属于 [待开展工作](docs/experiment-plan.md)。
+工具基于 ARE 1.2.0，ERL 部分依据公开协议独立实现，当前 ReAct 入口采用串行工具调用。实验结果见[一期和二期报告](gaia2-reproduction/results/issue1-20261207/phase2/REPORT_FINAL_PHASE1_PHASE2.md)和 [RSI 第 1–12 轮复核](gaia2-reproduction/results/rsi-20261208/AUDIT_20261212.md)。
 
 ## 开始使用
 

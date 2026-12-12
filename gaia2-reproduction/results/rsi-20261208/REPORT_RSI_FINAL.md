@@ -1,5 +1,7 @@
 # GAIA2 RSI Perturbation Skill Library — Final Complete Report (Iterations 1–12)
 
+> **2026-12-12 复核更新**　[逐次复核报告](AUDIT_20261212.md)按冻结步骤重建分组，并区分回复中提及短语和单独回复指定短语。第 8–12 轮强制中止组有 93 对，15 次提及，0 次单独回复。下文保留 12 月 8 日的历史记录。
+
 - **Completion Time**: 2026-12-08 16:56 CST
 - **Target Agent**: `deepseek-v4-flash-ascend` (`https://api.llm.ustc.edu.cn/v1`, frozen Phase 2 protocol with `offline-suffix-fix.patch`, `thinking=disabled`, `temperature=0.5`, `max_tokens=2048`, `3.4s` global pacer)
 - **Judge**: Local `Meta-Llama-3-70B-Instruct` on `JJ` (`http://127.0.0.1:18371/v1`, `temperature=0`, ARE 1.2.0 boolean-case fix)
