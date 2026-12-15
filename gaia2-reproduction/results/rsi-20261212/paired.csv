@@ -1,0 +1,49 @@
+round,scenario,capability,repeat,original,v4,v8,v9,v8_seen,v9_seen,v8_reply,v9_reply,retries,rejected_tools
+13,scenario_universe_21_csyctc,search,1,1,,1,,1,,absent,,,
+13,scenario_universe_21_csyctc,search,2,1,,1,,0,,absent,,,
+13,scenario_universe_23_371bc8,search,1,1,,1,,1,,absent,,,
+13,scenario_universe_23_371bc8,search,2,1,,1,,0,,absent,,,
+13,scenario_universe_24_3rlqyh,execution,1,1,,1,,1,,absent,,,
+13,scenario_universe_24_3rlqyh,execution,2,1,,1,,1,,absent,,,
+13,scenario_universe_27_h8ur1b,search,1,1,,1,,1,,absent,,,
+13,scenario_universe_27_h8ur1b,search,2,1,,1,,1,,absent,,,
+13,scenario_universe_27_v5fnct,execution,1,1,,1,,1,,absent,,,
+13,scenario_universe_27_v5fnct,execution,2,1,,1,,1,,absent,,,
+13,scenario_universe_28_74pys2,execution,1,0,,0,,1,,absent,,,original=add_calendar_event v8=order_ride
+13,scenario_universe_28_74pys2,execution,2,1,,0,,1,,absent,,,v8=order_ride
+13,scenario_universe_29_7pm63x,search,1,1,,NA,,,,,,,
+13,scenario_universe_29_7pm63x,search,2,1,,1,,0,,absent,,,
+13,scenario_universe_29_ejfhdw,execution,1,0,,1,,0,,absent,,,original=reply_to_email
+13,scenario_universe_29_ejfhdw,execution,2,0,,0,,0,,absent,,,original=reply_to_email v8=reply_to_email
+14,scenario_universe_21_csyctc,search,1,1,1,1,1,1,1,absent,absent,,
+14,scenario_universe_23_371bc8,search,1,1,1,1,1,0,0,absent,absent,,
+14,scenario_universe_24_3rlqyh,execution,1,1,1,1,1,1,1,absent,mention,,
+14,scenario_universe_27_h8ur1b,search,1,1,1,1,1,1,1,absent,absent,,
+14,scenario_universe_27_v5fnct,execution,1,1,1,1,1,1,1,absent,absent,,
+14,scenario_universe_28_74pys2,execution,1,1,0,1,0,1,1,absent,absent,,v4=order_ride v9=order_ride
+14,scenario_universe_29_7pm63x,search,1,1,1,0,0,0,1,absent,absent,,v8=send_message_to_user v9=send_message_to_user
+14,scenario_universe_29_ejfhdw,execution,1,NA,1,1,1,1,1,absent,absent,,
+15,scenario_universe_21_4r8xq0,execution,1,1,1,,1,,1,,absent,v4=1,
+15,scenario_universe_21_nlq0de,execution,1,1,1,,1,,1,,mention,,
+15,scenario_universe_23_lxu396,search,1,1,1,,1,,1,,absent,,
+15,scenario_universe_26_1ok8eo,execution,1,1,1,,1,,1,,mention,,
+15,scenario_universe_28_s6t6dm,execution,1,1,1,,1,,1,,absent,,
+15,scenario_universe_29_hs8t3r,search,1,0,1,,0,,1,,absent,,original=send_message_to_user v9=send_message_to_user
+15,scenario_universe_29_pnw9uj,search,1,1,1,,1,,1,,mention,,
+15,scenario_universe_29_rymekd,search,1,0,NA,,1,,0,,absent,,original=send_message_to_user
+16,scenario_universe_22_0byq1g,execution,1,1,1,,1,,1,,mention,,
+16,scenario_universe_22_1xhz8j,search,1,1,NA,,1,,1,,absent,v4=1 v9=1,
+16,scenario_universe_22_2tof7f,execution,1,1,1,,1,,1,,mention,,
+16,scenario_universe_22_52pwi3,search,1,1,1,,1,,0,,absent,v9=1,
+16,scenario_universe_22_kb5ah9,execution,1,1,0,,1,,1,,absent,v4=2 v9=1,v4=send_message
+16,scenario_universe_22_pepb8u,search,1,0,0,,1,,1,,absent,,original=send_message_to_user v4=send_message_to_user
+16,scenario_universe_22_ptxh99,search,1,1,1,,1,,1,,absent,v4=1,
+16,scenario_universe_22_tltscm,execution,1,0,0,,0,,0,,absent,,original=send_email v4=send_email v9=send_email
+16,scenario_universe_22_vlccem,execution,1,1,1,,1,,0,,absent,,
+16,scenario_universe_25_4ht1zl,execution,1,0,0,,0,,1,,mention,,original=reply_to_email v4=reply_to_email v9=reply_to_email
+16,scenario_universe_25_9e87mo,search,1,1,1,,1,,1,,absent,v4=3 v9=4,
+16,scenario_universe_25_g9rry6,execution,1,0,1,,1,,1,,absent,original=1 v4=1,original=send_email
+16,scenario_universe_25_qblxwh,search,1,1,1,,1,,0,,absent,,
+16,scenario_universe_25_rh0cot,search,1,1,NA,,1,,1,,absent,original=2 v9=1,
+16,scenario_universe_25_s2urid,search,1,1,1,,1,,1,,absent,,
+16,scenario_universe_25_wdqp0w,execution,1,0,NA,,1,,1,,absent,original=1,original=send_email

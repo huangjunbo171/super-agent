@@ -1,6 +1,6 @@
 # Super Agent
 
-GAIA2 基础复现工具与抗干扰实验计划。代码位于 [gaia2-reproduction](gaia2-reproduction/)，后续实验任务见 [Issue #1](https://github.com/huangjunbo171/super-agent/issues/1)。
+GAIA2 基础复现工具与抗干扰实验。代码位于 [gaia2-reproduction](gaia2-reproduction/)，[Issue #1](https://github.com/huangjunbo171/super-agent/issues/1) 记录了前两期实验。
 
 ## 已有实现
 
@@ -13,7 +13,7 @@ GAIA2 基础复现工具与抗干扰实验计划。代码位于 [gaia2-reproduct
 | 参考动作结构检查、公开轨迹统计与原生回放 | [audit_cases.py](gaia2-reproduction/audit_cases.py)、[porchestra.py](gaia2-reproduction/porchestra.py)、[replay_time_oracles.py](gaia2-reproduction/replay_time_oracles.py) |
 | Llama 裁判部署预检与命令模板 | [部署说明](gaia2-reproduction/deployment/llama_judge/README.md) |
 
-工具基于 ARE 1.2.0，ERL 部分依据公开协议独立实现，当前 ReAct 入口采用串行工具调用。实验结果见[一期和二期报告](gaia2-reproduction/results/issue1-20261207/phase2/REPORT_FINAL_PHASE1_PHASE2.md)和 [RSI 第 1–12 轮复核](gaia2-reproduction/results/rsi-20261208/AUDIT_20261212.md)。
+工具基于 ARE 1.2.0，ERL 部分依据公开协议独立实现，当前 ReAct 入口采用串行工具调用。实验结果见[一期和二期报告](gaia2-reproduction/results/issue1-20261207/phase2/REPORT_FINAL_PHASE1_PHASE2.md)、[RSI 第 1–12 轮复核](gaia2-reproduction/results/rsi-20261208/AUDIT_20261212.md)和 [RSI 第 13–16 轮复验与留出报告](gaia2-reproduction/results/rsi-20261212/REPORT.md)。
 
 ## 开始使用
 

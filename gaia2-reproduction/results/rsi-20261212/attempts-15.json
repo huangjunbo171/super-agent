@@ -1,0 +1,37 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "calls": {
+        "deepseek-flash-2": 41
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T22:35:58.917113+08:00",
+      "hold": 2.101248,
+      "next_start": "2026-12-12T22:36:33.374437+08:00",
+      "provider_units": 0.364042,
+      "reason": "APITimeoutError",
+      "run_id": "live-13d169aa3323f1c5af4aeeceaf9361eb8fc36add3ce60695b72f7291fb0585e5",
+      "seconds_to_next_start": 34.457,
+      "started": "2026-12-12T22:27:24.013094+08:00"
+    }
+  ],
+  "calls": {
+    "Meta-Llama-3-70B-Instruct": 69,
+    "deepseek-flash-2": 871
+  },
+  "daily_units": {
+    "2026-12-12": 10.1146024
+  },
+  "last_probe": {
+    "at": "2026-12-12T22:39:21.425276+08:00",
+    "daily_remaining": 80.8145416
+  },
+  "ledger_only": [],
+  "ledger_only_units": 0.0,
+  "paid_charges": 871,
+  "provider_units": 10.1146024,
+  "response_units": 10.1146024,
+  "timeout_hold": 2.101248,
+  "zero_charges": 0
+}

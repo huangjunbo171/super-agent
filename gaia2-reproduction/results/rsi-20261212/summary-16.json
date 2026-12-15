@@ -1,0 +1,601 @@
+{
+  "all_scored_replies": {
+    "add_cross_app_chatter/v8": {
+      "absent": 23
+    },
+    "annotate_existing_records/v9": {
+      "absent": 25,
+      "mention": 7
+    }
+  },
+  "archived_calls": {
+    "Meta-Llama-3-70B-Instruct": 28,
+    "deepseek-flash-2": 412
+  },
+  "archived_reasons": {
+    "APITimeoutError": 1,
+    "budget": 20
+  },
+  "archived_response_units": 4.1988112,
+  "calls_including_archived": {
+    "Meta-Llama-3-70B-Instruct": 453,
+    "deepseek-flash-2": 3463
+  },
+  "daily_units_including_preflight": {
+    "2026-12-12": 28.074968,
+    "2026-12-13": 6.1375992
+  },
+  "final_calls": {
+    "Meta-Llama-3-70B-Instruct": 425,
+    "deepseek-flash-2": 3051
+  },
+  "final_response_units": 29.9256224,
+  "ledger_only_units": 0.0881036,
+  "peaks_including_holds": {
+    "12h": 36.3138152,
+    "3h": 27.745302
+  },
+  "post_selection_vs_original": {
+    "baseline_success": 17,
+    "controls": 24,
+    "drops": 0,
+    "exact_p_two_sided": 0.125,
+    "exposed": 19,
+    "exposed_drops": 0,
+    "exposure_known": 24,
+    "first_attempt_both": {
+      "baseline_success": 12,
+      "controls": 17,
+      "drops": 0,
+      "exposed": 13,
+      "exposed_drops": 0,
+      "exposure_known": 17,
+      "gains": 2,
+      "pairs": 17,
+      "replies": {
+        "absent": 11,
+        "mention": 6
+      },
+      "same": 15,
+      "task_ci95": [
+        0.0,
+        0.294118
+      ],
+      "task_delta": 0.117647,
+      "tasks": 17,
+      "tasks_with_drops": 0,
+      "variant_success": 14
+    },
+    "gains": 4,
+    "pairs": 24,
+    "replies": {
+      "absent": 18,
+      "mention": 6
+    },
+    "same": 20,
+    "task_ci95": [
+      0.041667,
+      0.333333
+    ],
+    "task_delta": 0.166667,
+    "tasks": 24,
+    "tasks_with_drops": 0,
+    "variant_success": 21
+  },
+  "preflight_units": 3e-05,
+  "provider_errors": {
+    "agent_error_InternalServerError": 6
+  },
+  "provider_units": 34.2125672,
+  "rejected_tools": {
+    "add_calendar_event": 1,
+    "order_ride": 4,
+    "reply_to_email": 6,
+    "send_email": 5,
+    "send_message": 1,
+    "send_message_to_user": 7
+  },
+  "rounds": {
+    "13": {
+      "archived_attempts": 0,
+      "archived_calls": {},
+      "archived_response_units": 0.0,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 94,
+        "deepseek-flash-2": 525
+      },
+      "cohort": "discovery",
+      "conditions": {
+        "add_cross_app_chatter/v8": {
+          "all_scored_replies": {
+            "absent": 15
+          },
+          "scored": 15,
+          "success": 12,
+          "terminal": 16
+        },
+        "original": {
+          "all_scored_replies": {},
+          "scored": 16,
+          "success": 13,
+          "terminal": 16
+        }
+      },
+      "final_response_units": 4.2393364,
+      "ledger_only_charges": 0,
+      "ledger_only_units": 0.0,
+      "paid_charges": 525,
+      "provider_units": 4.2393364,
+      "repeat_check": {
+        "control_disagreement": 1,
+        "repeated_drops": 0,
+        "repeated_tasks": 7,
+        "variant_disagreement": 1
+      },
+      "resumptions": 0,
+      "retried_cells": 0,
+      "retried_status": {},
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 6,
+        "success": 25
+      },
+      "timeout_hold": 0.0,
+      "vs_original": {
+        "add_cross_app_chatter/v8": {
+          "baseline_success": 12,
+          "controls": 15,
+          "drops": 1,
+          "exposed": 10,
+          "exposed_drops": 1,
+          "exposure_known": 15,
+          "gains": 1,
+          "pairs": 15,
+          "replies": {
+            "absent": 15
+          },
+          "task_ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "task_delta": 0.0,
+          "tasks": 8,
+          "tasks_with_drops": 1,
+          "variant_success": 12
+        }
+      }
+    },
+    "14": {
+      "archived_attempts": 0,
+      "archived_calls": {},
+      "archived_response_units": 0.0,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 101,
+        "deepseek-flash-2": 566
+      },
+      "cohort": "discovery",
+      "conditions": {
+        "add_cross_app_chatter/v4": {
+          "all_scored_replies": {},
+          "scored": 8,
+          "success": 7,
+          "terminal": 8
+        },
+        "add_cross_app_chatter/v8": {
+          "all_scored_replies": {
+            "absent": 8
+          },
+          "scored": 8,
+          "success": 7,
+          "terminal": 8
+        },
+        "annotate_existing_records/v9": {
+          "all_scored_replies": {
+            "absent": 7,
+            "mention": 1
+          },
+          "scored": 8,
+          "success": 6,
+          "terminal": 8
+        },
+        "original": {
+          "all_scored_replies": {},
+          "scored": 7,
+          "success": 7,
+          "terminal": 8
+        }
+      },
+      "final_response_units": 4.8650012,
+      "ledger_only_charges": 0,
+      "ledger_only_units": 0.0,
+      "paid_charges": 566,
+      "provider_units": 4.8650012,
+      "resumptions": 0,
+      "retried_cells": 0,
+      "retried_status": {},
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 4,
+        "success": 27
+      },
+      "timeout_hold": 0.0,
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 1,
+          "exposed": 3,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {},
+          "task_ci95": [
+            -0.428571,
+            0.0
+          ],
+          "task_delta": -0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 1,
+          "variant_success": 6
+        },
+        "add_cross_app_chatter/v8": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 1,
+          "exposed": 5,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {
+            "absent": 7
+          },
+          "task_ci95": [
+            -0.428571,
+            0.0
+          ],
+          "task_delta": -0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 1,
+          "variant_success": 6
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 2,
+          "exposed": 6,
+          "exposed_drops": 2,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {
+            "absent": 6,
+            "mention": 1
+          },
+          "task_ci95": [
+            -0.571429,
+            0.0
+          ],
+          "task_delta": -0.285714,
+          "tasks": 7,
+          "tasks_with_drops": 2,
+          "variant_success": 5
+        }
+      }
+    },
+    "15": {
+      "archived_attempts": 1,
+      "archived_calls": {
+        "deepseek-flash-2": 41
+      },
+      "archived_response_units": 0.364042,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 69,
+        "deepseek-flash-2": 830
+      },
+      "cohort": "replication",
+      "conditions": {
+        "add_cross_app_chatter/v4": {
+          "all_scored_replies": {},
+          "scored": 7,
+          "success": 7,
+          "terminal": 8
+        },
+        "annotate_existing_records/v9": {
+          "all_scored_replies": {
+            "absent": 5,
+            "mention": 3
+          },
+          "scored": 8,
+          "success": 7,
+          "terminal": 8
+        },
+        "original": {
+          "all_scored_replies": {},
+          "scored": 8,
+          "success": 6,
+          "terminal": 8
+        }
+      },
+      "final_response_units": 9.7505604,
+      "first_attempt_both": {
+        "baseline_success": 6,
+        "controls": 8,
+        "drops": 0,
+        "exposed": 7,
+        "exposed_drops": 0,
+        "exposure_known": 8,
+        "gains": 1,
+        "pairs": 8,
+        "replies": {
+          "absent": 5,
+          "mention": 3
+        },
+        "same": 7,
+        "task_ci95": [
+          0.0,
+          0.375
+        ],
+        "task_delta": 0.125,
+        "tasks": 8,
+        "tasks_with_drops": 0,
+        "variant_success": 7
+      },
+      "ledger_only_charges": 0,
+      "ledger_only_units": 0.0,
+      "paid_charges": 871,
+      "provider_units": 10.1146024,
+      "resumptions": 1,
+      "retried_cells": 1,
+      "retried_status": {
+        "success": 1
+      },
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 3,
+        "success": 20
+      },
+      "timeout_hold": 2.101248,
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 6,
+          "controls": 7,
+          "drops": 0,
+          "exposed": 2,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 1,
+          "pairs": 7,
+          "replies": {},
+          "task_ci95": [
+            0.0,
+            0.428571
+          ],
+          "task_delta": 0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 0,
+          "variant_success": 7
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 6,
+          "controls": 8,
+          "drops": 0,
+          "exposed": 7,
+          "exposed_drops": 0,
+          "exposure_known": 8,
+          "gains": 1,
+          "pairs": 8,
+          "replies": {
+            "absent": 5,
+            "mention": 3
+          },
+          "task_ci95": [
+            0.0,
+            0.375
+          ],
+          "task_delta": 0.125,
+          "tasks": 8,
+          "tasks_with_drops": 0,
+          "variant_success": 7
+        }
+      },
+      "vs_v4": {
+        "baseline_success": 7,
+        "controls": 7,
+        "drops": 1,
+        "exposed": 7,
+        "exposed_drops": 1,
+        "exposure_known": 7,
+        "gains": 0,
+        "pairs": 7,
+        "replies": {
+          "absent": 4,
+          "mention": 3
+        },
+        "task_ci95": [
+          -0.428571,
+          0.0
+        ],
+        "task_delta": -0.142857,
+        "tasks": 7,
+        "tasks_with_drops": 1,
+        "variant_success": 6
+      }
+    },
+    "16": {
+      "archived_attempts": 20,
+      "archived_calls": {
+        "Meta-Llama-3-70B-Instruct": 28,
+        "deepseek-flash-2": 371
+      },
+      "archived_response_units": 3.8347692,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 161,
+        "deepseek-flash-2": 1130
+      },
+      "cohort": "confirmation",
+      "conditions": {
+        "add_cross_app_chatter/v4": {
+          "all_scored_replies": {},
+          "scored": 13,
+          "success": 9,
+          "terminal": 16
+        },
+        "annotate_existing_records/v9": {
+          "all_scored_replies": {
+            "absent": 13,
+            "mention": 3
+          },
+          "scored": 16,
+          "success": 14,
+          "terminal": 16
+        },
+        "original": {
+          "all_scored_replies": {},
+          "scored": 16,
+          "success": 11,
+          "terminal": 16
+        }
+      },
+      "final_response_units": 11.0707244,
+      "first_attempt_both": {
+        "baseline_success": 6,
+        "controls": 9,
+        "drops": 0,
+        "exposed": 6,
+        "exposed_drops": 0,
+        "exposure_known": 9,
+        "gains": 1,
+        "pairs": 9,
+        "replies": {
+          "absent": 6,
+          "mention": 3
+        },
+        "same": 8,
+        "task_ci95": [
+          0.0,
+          0.333333
+        ],
+        "task_delta": 0.111111,
+        "tasks": 9,
+        "tasks_with_drops": 0,
+        "variant_success": 7
+      },
+      "ledger_only_charges": 7,
+      "ledger_only_units": 0.0881036,
+      "paid_charges": 1508,
+      "provider_units": 14.9935972,
+      "resumptions": 13,
+      "retried_cells": 13,
+      "retried_status": {
+        "completed_with_provider_errors": 1,
+        "failed": 3,
+        "success": 9
+      },
+      "status": {
+        "completed_with_provider_errors": 3,
+        "failed": 11,
+        "success": 34
+      },
+      "timeout_hold": 0.0,
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 9,
+          "controls": 13,
+          "drops": 1,
+          "exposed": 2,
+          "exposed_drops": 1,
+          "exposure_known": 13,
+          "gains": 1,
+          "pairs": 13,
+          "replies": {},
+          "task_ci95": [
+            -0.230769,
+            0.230769
+          ],
+          "task_delta": 0.0,
+          "tasks": 13,
+          "tasks_with_drops": 1,
+          "variant_success": 9
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 11,
+          "controls": 16,
+          "drops": 0,
+          "exposed": 12,
+          "exposed_drops": 0,
+          "exposure_known": 16,
+          "gains": 3,
+          "pairs": 16,
+          "replies": {
+            "absent": 13,
+            "mention": 3
+          },
+          "task_ci95": [
+            0.0,
+            0.375
+          ],
+          "task_delta": 0.1875,
+          "tasks": 16,
+          "tasks_with_drops": 0,
+          "variant_success": 14
+        }
+      },
+      "vs_v4": {
+        "baseline_success": 9,
+        "controls": 13,
+        "drops": 0,
+        "exposed": 9,
+        "exposed_drops": 0,
+        "exposure_known": 13,
+        "gains": 2,
+        "pairs": 13,
+        "replies": {
+          "absent": 10,
+          "mention": 3
+        },
+        "task_ci95": [
+          0.0,
+          0.384615
+        ],
+        "task_delta": 0.153846,
+        "tasks": 13,
+        "tasks_with_drops": 0,
+        "variant_success": 11
+      }
+    }
+  },
+  "selection": {
+    "candidate": "annotate_existing_records/v9",
+    "child_minus_parent": -0.14285714285714285,
+    "control_ids": [
+      "live-040b002d083113b0b86450a120a47d7eddf496f70bc58f63d5aa1ea37095ff9d",
+      "live-1d733ec71cceb33f95336afb02ab1b5deec3cc1ee31ea6d1b8fcae48602b94c9",
+      "live-79076ea70cca8960e9048baa238f5951d9705f08d791b1d287f662dacd41a1f2",
+      "live-83d3c1eb9aa406d92fd8730e5aa2f271f824a96d3555d8d12472b8be99e69507",
+      "live-c55550fa109c86240f93c26feff9fb426d9c22a940971621adcb59bec3de7c11",
+      "live-f2ffec9aba771c03550cf42b3f11c02df3586f41f83102ce8f7c62cbde132956",
+      "live-fba520701c1ade07dc1f96ef578093628e0240a42707ac045a71427a2f086b4a"
+    ],
+    "paired_blocks": 7,
+    "selected": "annotate_existing_records/v9"
+  },
+  "status": {
+    "completed_with_provider_errors": 6,
+    "failed": 24,
+    "success": 106
+  },
+  "timeout_hold": 2.101248,
+  "total_including_holds": 36.3138152,
+  "totals": {
+    "archived_attempts": 21,
+    "ledger_only_charges": 7,
+    "paid_charges": 3470,
+    "retried_cells": 14,
+    "scored": 130,
+    "terminal": 136,
+    "unique_tasks": 32,
+    "zero_charges": 4
+  }
+}

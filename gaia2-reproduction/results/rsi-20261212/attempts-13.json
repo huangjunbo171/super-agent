@@ -1,0 +1,21 @@
+{
+  "attempts": [],
+  "calls": {
+    "Meta-Llama-3-70B-Instruct": 94,
+    "deepseek-flash-2": 525
+  },
+  "daily_units": {
+    "2026-12-12": 4.2393364
+  },
+  "last_probe": {
+    "at": "2026-12-12T21:04:22.657312+08:00",
+    "daily_remaining": 95.783392
+  },
+  "ledger_only": [],
+  "ledger_only_units": 0.0,
+  "paid_charges": 525,
+  "provider_units": 4.2393364,
+  "response_units": 4.2393364,
+  "timeout_hold": 0,
+  "zero_charges": 2
+}

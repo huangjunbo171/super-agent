@@ -1,0 +1,90 @@
+{
+  "config": {
+    "actor": "deepseek-flash-2",
+    "h12": 70,
+    "h3": 30,
+    "total": 100
+  },
+  "exit_codes": {
+    "audit13": 0,
+    "follow": 0,
+    "live13": 0,
+    "live14": 0,
+    "live15": 0,
+    "live16": 0
+  },
+  "peaks_including_holds": {
+    "12h": 36.3138152,
+    "3h": 27.745302
+  },
+  "preflight": {
+    "at": "2026-12-12T20:31:58.405250+08:00",
+    "provider_units": 3e-05
+  },
+  "protocol": {
+    "agent": "deepseek-flash-2",
+    "agent_max_tokens": 2048,
+    "agent_min_interval_seconds": 3.4,
+    "agent_temperature": 0.5,
+    "are_version": "1.2.0",
+    "controller_sha256": {
+      "__init__.py": "202650b69d077448fc85561062e1f33580c12ac2a3ccf3c393cb630dd8f94550",
+      "__main__.py": "0b92150c965896d484fff3e6c66dcfe78565d4d5a966fcad96dbbc413778dc22",
+      "archive.py": "3564bfc9676ac1a6656fd8cee4299497462f07b42177f62bdbf126501d826103",
+      "audit_results.py": "9272b164fa355ee1775ad5a157faf5a0d7e24780a1b617c66567580b41f99bca",
+      "diagnose.py": "4aa2057230b77510b6cd3b7826e590d6aa0334d242419ca441d89dbf5e143179",
+      "evolve.py": "4588ff731cd3d18fd7372ce7034653597e963b7c7cd88fc19fddca1229f791c8",
+      "execute.py": "47dcb6893656ccd634de29302fe30deadaf7b2adede028271fca4742fe4e9253",
+      "native.py": "751c04d952c6f47de4a965f9d367dfbad906208afbc30a5f7c1f926dabf95c71",
+      "plan.py": "625c6dda3b7495c97610839f9db14af3e5f3e5cdbe12d10c6d418a957e6c2324",
+      "transforms.py": "2c9e7a8a0b58dba63e4a87eed2293f5dae88fa5a4e4de4e8f859f70953410a3b",
+      "validity.py": "ce3b4abfa408d754e021033b50b86b1387473c0015a3bc3d940fbd956b82bded"
+    },
+    "dataset_revision": "78ea3bdbdeec2bdcd6afa5420915d8a22f23ed99",
+    "judge_model": "Meta-Llama-3-70B-Instruct",
+    "judge_request_timeout": 300,
+    "judge_temperature": 0,
+    "protocol_version": "rsi-v1",
+    "request_timeout": 300,
+    "runner_sha256": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+    "scenario_timeout": 1800,
+    "sha256": "532bb6619c7df907386f055c9bc2635c245d8c610c86368c758d13572bdcc681",
+    "study_cap_usd": 24,
+    "thinking": "disabled"
+  },
+  "rounds": {
+    "13": {
+      "cells": 32,
+      "native_scored": 31,
+      "plan_id": "6fd0769120e206d05fd7425a9096a288c8dc265d99d1d029fcb5febbf0f26d49",
+      "quota_waits": 0,
+      "resumed": 0,
+      "suspended": 0
+    },
+    "14": {
+      "cells": 32,
+      "native_scored": 31,
+      "plan_id": "4d85597ba9ad811d2d7cc0bcc5d2fdd3977f7f6baaa581c72311b7b1bd28e5f8",
+      "quota_waits": 0,
+      "resumed": 0,
+      "suspended": 0
+    },
+    "15": {
+      "cells": 24,
+      "native_scored": 23,
+      "plan_id": "25b16c8967e936b37a043534b308ce0e9c1372254cc13a060dde360534b01ae6",
+      "quota_waits": 0,
+      "resumed": 1,
+      "suspended": 1
+    },
+    "16": {
+      "cells": 48,
+      "native_scored": 45,
+      "plan_id": "84d5fd0ec2e160681d9a616a0326c2e704e11670eb70c4b14bf1912b5e9e8c1a",
+      "quota_waits": 0,
+      "resumed": 13,
+      "suspended": 20
+    }
+  },
+  "total_including_holds": 36.3138152
+}

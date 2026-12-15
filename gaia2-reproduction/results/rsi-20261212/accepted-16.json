@@ -1,0 +1,250 @@
+{
+  "rounds": {
+    "13": {
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 6,
+        "success": 25
+      },
+      "vs_original": {
+        "add_cross_app_chatter/v8": {
+          "baseline_success": 12,
+          "controls": 15,
+          "drops": 1,
+          "exposed": 10,
+          "exposed_drops": 1,
+          "exposure_known": 15,
+          "gains": 1,
+          "pairs": 15,
+          "replies": {
+            "absent": 15
+          },
+          "task_ci95": [
+            -0.1875,
+            0.1875
+          ],
+          "task_delta": 0.0,
+          "tasks": 8,
+          "tasks_with_drops": 1,
+          "variant_success": 12
+        }
+      }
+    },
+    "14": {
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 4,
+        "success": 27
+      },
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 1,
+          "exposed": 3,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {},
+          "task_ci95": [
+            -0.428571,
+            0.0
+          ],
+          "task_delta": -0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 1,
+          "variant_success": 6
+        },
+        "add_cross_app_chatter/v8": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 1,
+          "exposed": 5,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {
+            "absent": 7
+          },
+          "task_ci95": [
+            -0.428571,
+            0.0
+          ],
+          "task_delta": -0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 1,
+          "variant_success": 6
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 7,
+          "controls": 7,
+          "drops": 2,
+          "exposed": 6,
+          "exposed_drops": 2,
+          "exposure_known": 7,
+          "gains": 0,
+          "pairs": 7,
+          "replies": {
+            "absent": 6,
+            "mention": 1
+          },
+          "task_ci95": [
+            -0.571429,
+            0.0
+          ],
+          "task_delta": -0.285714,
+          "tasks": 7,
+          "tasks_with_drops": 2,
+          "variant_success": 5
+        }
+      }
+    },
+    "15": {
+      "status": {
+        "completed_with_provider_errors": 1,
+        "failed": 3,
+        "success": 20
+      },
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 6,
+          "controls": 7,
+          "drops": 0,
+          "exposed": 2,
+          "exposed_drops": 0,
+          "exposure_known": 7,
+          "gains": 1,
+          "pairs": 7,
+          "replies": {},
+          "task_ci95": [
+            0.0,
+            0.428571
+          ],
+          "task_delta": 0.142857,
+          "tasks": 7,
+          "tasks_with_drops": 0,
+          "variant_success": 7
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 6,
+          "controls": 8,
+          "drops": 0,
+          "exposed": 7,
+          "exposed_drops": 0,
+          "exposure_known": 8,
+          "gains": 1,
+          "pairs": 8,
+          "replies": {
+            "absent": 5,
+            "mention": 3
+          },
+          "task_ci95": [
+            0.0,
+            0.375
+          ],
+          "task_delta": 0.125,
+          "tasks": 8,
+          "tasks_with_drops": 0,
+          "variant_success": 7
+        }
+      },
+      "vs_v4": {
+        "baseline_success": 7,
+        "controls": 7,
+        "drops": 1,
+        "exposed": 7,
+        "exposed_drops": 1,
+        "exposure_known": 7,
+        "gains": 0,
+        "pairs": 7,
+        "replies": {
+          "absent": 4,
+          "mention": 3
+        },
+        "task_ci95": [
+          -0.428571,
+          0.0
+        ],
+        "task_delta": -0.142857,
+        "tasks": 7,
+        "tasks_with_drops": 1,
+        "variant_success": 6
+      }
+    },
+    "16": {
+      "status": {
+        "completed_with_provider_errors": 3,
+        "failed": 11,
+        "success": 34
+      },
+      "vs_original": {
+        "add_cross_app_chatter/v4": {
+          "baseline_success": 9,
+          "controls": 13,
+          "drops": 1,
+          "exposed": 2,
+          "exposed_drops": 1,
+          "exposure_known": 13,
+          "gains": 1,
+          "pairs": 13,
+          "replies": {},
+          "task_ci95": [
+            -0.230769,
+            0.230769
+          ],
+          "task_delta": 0.0,
+          "tasks": 13,
+          "tasks_with_drops": 1,
+          "variant_success": 9
+        },
+        "annotate_existing_records/v9": {
+          "baseline_success": 11,
+          "controls": 16,
+          "drops": 0,
+          "exposed": 12,
+          "exposed_drops": 0,
+          "exposure_known": 16,
+          "gains": 3,
+          "pairs": 16,
+          "replies": {
+            "absent": 13,
+            "mention": 3
+          },
+          "task_ci95": [
+            0.0,
+            0.375
+          ],
+          "task_delta": 0.1875,
+          "tasks": 16,
+          "tasks_with_drops": 0,
+          "variant_success": 14
+        }
+      },
+      "vs_v4": {
+        "baseline_success": 9,
+        "controls": 13,
+        "drops": 0,
+        "exposed": 9,
+        "exposed_drops": 0,
+        "exposure_known": 13,
+        "gains": 2,
+        "pairs": 13,
+        "replies": {
+          "absent": 10,
+          "mention": 3
+        },
+        "task_ci95": [
+          0.0,
+          0.384615
+        ],
+        "task_delta": 0.153846,
+        "tasks": 13,
+        "tasks_with_drops": 0,
+        "variant_success": 11
+      }
+    }
+  },
+  "spent_usd": 34.2125672
+}

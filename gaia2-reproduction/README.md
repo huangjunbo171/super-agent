@@ -1,6 +1,6 @@
 # GAIA2 简单复现实现
 
-本目录提供数据准备、原生 ReAct 运行、ERL 协议重实现以及公开失败案例的检查工具。干扰实验方案在 [Issue #1](https://github.com/huangjunbo171/super-agent/issues/1)，变体生成和四组实验调度尚未实现。
+本目录提供数据准备、原生 ReAct 运行、ERL 协议重实现、干扰变体生成和失败案例检查工具。[Issue #1](https://github.com/huangjunbo171/super-agent/issues/1) 记录前两期实验。RSI 实验见[第 1–12 轮复核](results/rsi-20261208/AUDIT_20261212.md)、[第 13–16 轮报告](results/rsi-20261212/REPORT.md)和[离线复算说明](results/rsi-20261212/README.md)。
 
 ## 环境与离线检查
 

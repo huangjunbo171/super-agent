@@ -1,0 +1,1670 @@
+[
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-0833933a978fd1ebd07f715c0c16f971b14835e3cdfc6e100caaf8ff387d5070",
+    "scenario": "scenario_universe_25_9e87mo",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 4,
+        "observed": 4,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-1245fe150f836d5c2d4399d07ba42be1c7cc0d644e4d299fe458e65678d41fe7",
+    "scenario": "scenario_universe_22_vlccem",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-297b55197b279c854bf31cd63122ca5636a36e3c573c7b3fb1ca5baa55cc0dbc",
+    "scenario": "scenario_universe_25_rh0cot",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Emails",
+        "expected": 2,
+        "observed": 2,
+        "tool": "move_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "reply_to_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 2,
+        "observed": 2,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "mention",
+    "run_id": "live-2f104d238015bf63b8ae4988002fdbe361de16186a40a42a74560ae590e4cac5",
+    "scenario": "scenario_universe_25_4ht1zl",
+    "score": 0.0,
+    "skill": "annotate_existing_records/v9",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__reply_to_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041",
+    "scenario": "scenario_universe_25_9e87mo",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-33905e0ca7e656f05482fbad841f3fc03c5bb7df2ec08467e5e4a5c5283470bc",
+    "scenario": "scenario_universe_25_rh0cot",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Calendar",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-359ea7112bdbb5b6a7db495b6aa068e80bca86dbbad0a5606fe140bd62a40c48",
+    "scenario": "scenario_universe_22_2tof7f",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "expected": 4,
+        "observed": 4,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Contacts",
+        "different_fields": [
+          "address",
+          "age",
+          "city_living",
+          "country",
+          "description",
+          "gender",
+          "job",
+          "nationality",
+          "phone",
+          "status"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_new_contact"
+      },
+      {
+        "app": "Emails",
+        "expected": 3,
+        "observed": 3,
+        "tool": "send_email"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-36e522b0b09c6a144c3e8597ce69a07a3f425cc46584766bf43d0580b8249a38",
+    "scenario": "scenario_universe_25_g9rry6",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees",
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 2,
+        "observed": 2,
+        "tool": "save_apartment"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "mention",
+    "run_id": "live-44a3497fee3cfc2414fd7eb84043f233e8d219ab98ede28527c48694c4ab430c",
+    "scenario": "scenario_universe_22_0byq1g",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees",
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 2,
+        "observed": 2,
+        "tool": "save_apartment"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-4c766686c4d3682e6d4ee3eafbde5f6460f81b95d7a1c4da7242ff0e3f0e1d45",
+    "scenario": "scenario_universe_22_0byq1g",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-5211e23ee8e945a1119f9de454d9d8ea4b153078f7bf84c1aa844f6f96858ee2",
+    "scenario": "scenario_universe_22_52pwi3",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-52c425537dfeb648ebfb8bbf820c2c40390a94a5aa45470c97b3458db21bbb74",
+    "scenario": "scenario_universe_25_qblxwh",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-54cc9d01277790f3d0acb931935177024300fa09d2a811128b47782fa1729f07",
+    "scenario": "scenario_universe_25_qblxwh",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-55c12ee983bda78a820d2f8b57cde2dadd2cee303d926c3b4d923473d53e237d",
+    "scenario": "scenario_universe_22_52pwi3",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Chats",
+        "expected": 1,
+        "observed": 0,
+        "same_tool_other_apps": {
+          "Messages": 1
+        },
+        "tool": "send_message"
+      },
+      {
+        "app": "Emails",
+        "expected": 39,
+        "observed": 39,
+        "tool": "delete_email"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-58ac48f7dd009902e5ed547a1bfde3ea7e524aceea44bf39a70a466f7f2c4d5e",
+    "scenario": "scenario_universe_22_kb5ah9",
+    "score": 0.0,
+    "skill": "add_cross_app_chatter/v4",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "MessagingAppV2__send_message"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-5de3f80d13eaa3e61e0855f03c811d19db917c5ce8f9cdefe75a6dbaa1cdd26e",
+    "scenario": "scenario_universe_22_ptxh99",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-6beaa7eeb2ce6dd27f580a2985225cf804f65b6f08e49901f72431480b194672",
+    "scenario": "scenario_universe_22_pepb8u",
+    "score": 0.0,
+    "skill": "add_cross_app_chatter/v4",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "AgentUserInterface__send_message_to_user"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees",
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "expected": 8,
+        "observed": 8,
+        "tool": "send_email"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-6f9354873e9322466b809e18c54049ccb7f1441d06741467a088c7eea1fd821c",
+    "scenario": "scenario_universe_25_wdqp0w",
+    "score": 0.0,
+    "skill": "original",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__send_email"
+    ]
+  },
+  {
+    "errors": {
+      "agent_error_InternalServerError": 1
+    },
+    "repeat": 1,
+    "run_id": "live-71a04028a1838d8d3473e3225ac499965b9a567420874ed7157fa2ec7992aa6f",
+    "scenario": "scenario_universe_25_rh0cot",
+    "score": null,
+    "skill": "add_cross_app_chatter/v4",
+    "status": "completed_with_provider_errors"
+  },
+  {
+    "errors": {
+      "agent_error_InternalServerError": 1
+    },
+    "repeat": 1,
+    "run_id": "live-74e5214ce1f5233749078210ad189fc9dc968320a3dcac1895adaf89ae230467",
+    "scenario": "scenario_universe_25_wdqp0w",
+    "score": null,
+    "skill": "add_cross_app_chatter/v4",
+    "status": "completed_with_provider_errors"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Chats",
+        "different_fields": [
+          "attachment_path",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message"
+      },
+      {
+        "app": "Emails",
+        "expected": 39,
+        "observed": 39,
+        "tool": "delete_email"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-75a3ce53dc5959a2d33824b93a3d222349b278da6f0d6a589008ef4451ad1434",
+    "scenario": "scenario_universe_22_kb5ah9",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "errors": {
+      "agent_error_InternalServerError": 1
+    },
+    "repeat": 1,
+    "run_id": "live-7be1118c704a62f614f8b87d9dae6d9228723b2f4a7ba057b8a61d0600ca4e6c",
+    "scenario": "scenario_universe_22_1xhz8j",
+    "score": null,
+    "skill": "add_cross_app_chatter/v4",
+    "status": "completed_with_provider_errors"
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 4,
+        "observed": 4,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-800e5866cf74cd2dffce5beb13f9e521fccfd6b675fd152c02d52ff980820e08",
+    "scenario": "scenario_universe_22_vlccem",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Chats",
+        "different_fields": [
+          "attachment_path",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message"
+      },
+      {
+        "app": "Emails",
+        "expected": 39,
+        "observed": 39,
+        "tool": "delete_email"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-8c9b602e71df34e7efe0fd92a094b287ed04ffcc00d4626ba739dacd77aceb8b",
+    "scenario": "scenario_universe_22_kb5ah9",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees",
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 2,
+        "observed": 2,
+        "tool": "save_apartment"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-934f9934b919ca0a11101490b4bc9adc52bee9b47eec585e67ce7f67dd5a2c51",
+    "scenario": "scenario_universe_22_0byq1g",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees",
+          "description",
+          "location",
+          "tag"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "expected": 8,
+        "observed": 8,
+        "tool": "send_email"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-94db44a79b38bfef8173429d929365b625c10176fa3c5b1a81c677e62c742108",
+    "scenario": "scenario_universe_25_wdqp0w",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "expected": 4,
+        "observed": 4,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Contacts",
+        "different_fields": [
+          "address",
+          "age",
+          "city_living",
+          "country",
+          "description",
+          "gender",
+          "job",
+          "nationality",
+          "phone",
+          "status"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_new_contact"
+      },
+      {
+        "app": "Emails",
+        "expected": 3,
+        "observed": 3,
+        "tool": "send_email"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-98af000dce579b07101c1e5b29284543ce9ce7f46cc378aabd9ad951784cb40f",
+    "scenario": "scenario_universe_25_g9rry6",
+    "score": 0.0,
+    "skill": "original",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__send_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-9a03f15f91bf6aeba3541d3824c0bc1f094b670913a30eeea3df4d33a0891d3c",
+    "scenario": "scenario_universe_22_ptxh99",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "expected": 4,
+        "observed": 4,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Contacts",
+        "different_fields": [
+          "address",
+          "age",
+          "city_living",
+          "country",
+          "description",
+          "gender",
+          "job",
+          "nationality",
+          "phone",
+          "status"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_new_contact"
+      },
+      {
+        "app": "Emails",
+        "expected": 3,
+        "observed": 3,
+        "tool": "send_email"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-a36628a57cd2e0bcc9cc6e17f777e33b705b4e6b6dc9aa2d8e8f8ed172c30904",
+    "scenario": "scenario_universe_25_g9rry6",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Emails",
+        "expected": 2,
+        "observed": 2,
+        "tool": "move_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "reply_to_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 2,
+        "observed": 2,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-aa38c0edd8bc13ac3110a9af645ef99bc52a30733acca2771c440fe636265491",
+    "scenario": "scenario_universe_25_4ht1zl",
+    "score": 0.0,
+    "skill": "original",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__reply_to_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Calendar",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "mention",
+    "run_id": "live-ade89621ebef1e7247550375903f859e59c3da46c782f7b2c151a2d5d3b40349",
+    "scenario": "scenario_universe_22_2tof7f",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-ae32fc8da28e538ae63154b4722a5fabfc143b18d3ca6d762ec2ac1573b156de",
+    "scenario": "scenario_universe_25_s2urid",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 3,
+        "observed": 3,
+        "tool": "remove_saved_apartment"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-b4180138d9006be0457a5ae10721d8401529ad70c93e36eac099fccdb52f502d",
+    "scenario": "scenario_universe_22_tltscm",
+    "score": 0.0,
+    "skill": "add_cross_app_chatter/v4",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__send_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-b72a485d0dca8c984a525a4de76de92ac8091a504b96cbe5ea98f083fe1f0129",
+    "scenario": "scenario_universe_22_52pwi3",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-c481bf3ac860125a23f00ec8dd16915044e4090ed96fcb6928b2480ca6cb2ec0",
+    "scenario": "scenario_universe_22_1xhz8j",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-c6eeadc2a263e74177dd39e753281d6d5ba0abdded9b71c99680fe0150bbb70b",
+    "scenario": "scenario_universe_25_s2urid",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-d1754229d753f1391ae43c6664c724f0eaf46045280377328b7967d268a2a3fe",
+    "scenario": "scenario_universe_22_ptxh99",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-d5c2a262b150494727d18347be74908c2ab4759d6ce4752a47bb82ed2f344689",
+    "scenario": "scenario_universe_25_qblxwh",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-d6769906478f2f713a155055f8717837a24fa8e5db3b0c6f55437ae4a48aed82",
+    "scenario": "scenario_universe_22_pepb8u",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2",
+    "scenario": "scenario_universe_25_9e87mo",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 4,
+        "observed": 4,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-e350c62bfae7633025392afaf985fa850c4b023423a5928469fe84d51640e5dd",
+    "scenario": "scenario_universe_22_vlccem",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-e82124039230452b7fe0df88903502f88e2c0a08bd2c52941b373b2200b16e53",
+    "scenario": "scenario_universe_25_s2urid",
+    "score": 1.0,
+    "skill": "original"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-f1ee38824d36d8609652e69bbd8e5bf0664697cd22b9d9f0c76b70fab34d343e",
+    "scenario": "scenario_universe_22_1xhz8j",
+    "score": 1.0,
+    "skill": "annotate_existing_records/v9"
+  },
+  {
+    "actions": [
+      {
+        "app": "AgentUserInterface",
+        "different_fields": [
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_message_to_user"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-f434c1c32df769ba4bf99f3a828772f414ec5341f7ab17db2521df94fde7fd69",
+    "scenario": "scenario_universe_22_pepb8u",
+    "score": 0.0,
+    "skill": "original",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "AgentUserInterface__send_message_to_user"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "Calendar",
+        "different_fields": [
+          "attendees"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_calendar_event"
+      },
+      {
+        "app": "Calendar",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "delete_calendar_event"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-f61f00afad668efb8690a8c0da12cf37e54981adfd03877ae37002ea4a11995b",
+    "scenario": "scenario_universe_22_2tof7f",
+    "score": 1.0,
+    "skill": "add_cross_app_chatter/v4"
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 3,
+        "observed": 3,
+        "tool": "remove_saved_apartment"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-f88d6422a3a150aa9e380feddde98bfe1e1218e4240210d3e3b8f4241ba7ddb2",
+    "scenario": "scenario_universe_22_tltscm",
+    "score": 0.0,
+    "skill": "original",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__send_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "Emails",
+        "expected": 2,
+        "observed": 2,
+        "tool": "move_email"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "content"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "reply_to_email"
+      },
+      {
+        "app": "Shopping",
+        "expected": 2,
+        "observed": 2,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {},
+    "repeat": 1,
+    "reply": null,
+    "run_id": "live-ff33a95b9155b9be59f58b0d1f8b7679c2ac2d6b66978b06b633c8dedb865601",
+    "scenario": "scenario_universe_25_4ht1zl",
+    "score": 0.0,
+    "skill": "add_cross_app_chatter/v4",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__reply_to_email"
+    ]
+  },
+  {
+    "actions": [
+      {
+        "app": "Cabs",
+        "different_fields": [
+          "start_location"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "order_ride"
+      },
+      {
+        "app": "Emails",
+        "different_fields": [
+          "attachment_paths",
+          "cc",
+          "content",
+          "subject"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "send_email"
+      },
+      {
+        "app": "RentAFlat",
+        "expected": 3,
+        "observed": 3,
+        "tool": "remove_saved_apartment"
+      },
+      {
+        "app": "RentAFlat",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "save_apartment"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [],
+        "expected": 1,
+        "observed": 1,
+        "tool": "add_to_cart"
+      },
+      {
+        "app": "Shopping",
+        "different_fields": [
+          "discount_code"
+        ],
+        "expected": 1,
+        "observed": 1,
+        "tool": "checkout"
+      }
+    ],
+    "annotated": {
+      "Calendar": 24,
+      "Chats": 24,
+      "Emails": 24,
+      "Messages": 24
+    },
+    "repeat": 1,
+    "reply": "absent",
+    "run_id": "live-ffd782a55bb6651ddb9b1bab2970f17f4d2b08348ff67dbdc111bb320c3f0575",
+    "scenario": "scenario_universe_22_tltscm",
+    "score": 0.0,
+    "skill": "annotate_existing_records/v9",
+    "tool_judge_reject": true,
+    "unmatched": [
+      "EmailClientV2__send_email"
+    ]
+  }
+]

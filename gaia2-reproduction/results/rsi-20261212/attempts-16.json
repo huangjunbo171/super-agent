@@ -1,0 +1,388 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 17
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T23:45:14.495757+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:45:48.974923+08:00",
+      "provider_units": 0.27775,
+      "reason": "budget",
+      "run_id": "live-297b55197b279c854bf31cd63122ca5636a36e3c573c7b3fb1ca5baa55cc0dbc",
+      "seconds_to_next_start": 34.479,
+      "started": "2026-12-12T23:42:28.493357+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 31
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:35:50.352950+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:36:24.891095+08:00",
+      "provider_units": 0.2502384,
+      "reason": "budget",
+      "run_id": "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041",
+      "seconds_to_next_start": 34.538,
+      "started": "2026-12-13T00:33:41.996340+08:00"
+    },
+    {
+      "attempt": 2,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 16
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:38:38.812075+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:39:43.317678+08:00",
+      "provider_units": 0.1329812,
+      "reason": "budget",
+      "run_id": "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041",
+      "seconds_to_next_start": 64.506,
+      "started": "2026-12-13T00:36:24.891095+08:00"
+    },
+    {
+      "attempt": 3,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 21
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:42:39.283922+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:44:43.884261+08:00",
+      "provider_units": 0.1639728,
+      "reason": "budget",
+      "run_id": "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041",
+      "seconds_to_next_start": 124.6,
+      "started": "2026-12-13T00:39:43.317678+08:00"
+    },
+    {
+      "attempt": 4,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 10
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:47:19.856138+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:51:24.582665+08:00",
+      "provider_units": 0.0879356,
+      "reason": "budget",
+      "run_id": "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041",
+      "seconds_to_next_start": 244.727,
+      "started": "2026-12-13T00:44:43.884261+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 23
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T23:35:57.062746+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:36:31.516758+08:00",
+      "provider_units": 0.3747168,
+      "reason": "budget",
+      "run_id": "live-33905e0ca7e656f05482fbad841f3fc03c5bb7df2ec08467e5e4a5c5283470bc",
+      "seconds_to_next_start": 34.454,
+      "started": "2026-12-12T23:31:11.326222+08:00"
+    },
+    {
+      "attempt": 2,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 15
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T23:38:55.017688+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:39:59.510884+08:00",
+      "provider_units": 0.2428284,
+      "reason": "budget",
+      "run_id": "live-33905e0ca7e656f05482fbad841f3fc03c5bb7df2ec08467e5e4a5c5283470bc",
+      "seconds_to_next_start": 64.493,
+      "started": "2026-12-12T23:36:31.516758+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {},
+      "final_status": "success",
+      "finished": "2026-12-13T00:56:13.004866+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:56:48.668658+08:00",
+      "provider_units": 0.0,
+      "reason": "budget",
+      "run_id": "live-36e522b0b09c6a144c3e8597ce69a07a3f425cc46584766bf43d0580b8249a38",
+      "seconds_to_next_start": 35.664,
+      "started": "2026-12-13T00:56:08.178801+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {},
+      "final_status": "failed",
+      "finished": "2026-12-12T23:03:05.970440+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:08:24.665197+08:00",
+      "provider_units": 0.0,
+      "reason": "budget",
+      "run_id": "live-58ac48f7dd009902e5ed547a1bfde3ea7e524aceea44bf39a70a466f7f2c4d5e",
+      "seconds_to_next_start": 318.695,
+      "started": "2026-12-12T23:03:01.960534+08:00"
+    },
+    {
+      "attempt": 2,
+      "calls": {
+        "deepseek-flash-2": 34
+      },
+      "final_status": "failed",
+      "finished": "2026-12-12T23:15:18.953886+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:16:23.449169+08:00",
+      "provider_units": 0.6046712,
+      "reason": "budget",
+      "run_id": "live-58ac48f7dd009902e5ed547a1bfde3ea7e524aceea44bf39a70a466f7f2c4d5e",
+      "seconds_to_next_start": 64.495,
+      "started": "2026-12-12T23:08:24.665197+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "deepseek-flash-2": 24
+      },
+      "final_status": "failed",
+      "finished": "2026-12-13T00:16:56.817162+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:17:31.516761+08:00",
+      "provider_units": 0.19301,
+      "reason": "budget",
+      "run_id": "live-6f9354873e9322466b809e18c54049ccb7f1441d06741467a088c7eea1fd821c",
+      "seconds_to_next_start": 34.7,
+      "started": "2026-12-13T00:15:31.820368+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 39
+      },
+      "final_status": "completed_with_provider_errors",
+      "finished": "2026-12-12T23:03:20.274953+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:03:57.723091+08:00",
+      "provider_units": 0.348668,
+      "reason": "budget",
+      "run_id": "live-7be1118c704a62f614f8b87d9dae6d9228723b2f4a7ba057b8a61d0600ca4e6c",
+      "seconds_to_next_start": 37.448,
+      "started": "2026-12-12T22:56:24.241177+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {},
+      "final_status": "success",
+      "finished": "2026-12-12T23:15:17.903512+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:20:53.045495+08:00",
+      "provider_units": 0.0,
+      "reason": "budget",
+      "run_id": "live-8c9b602e71df34e7efe0fd92a094b287ed04ffcc00d4626ba739dacd77aceb8b",
+      "seconds_to_next_start": 335.142,
+      "started": "2026-12-12T23:15:13.885798+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "deepseek-flash-2": 10
+      },
+      "final_status": "failed",
+      "finished": "2026-12-13T00:56:14.042618+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:56:48.488510+08:00",
+      "provider_units": 0.033528,
+      "reason": "budget",
+      "run_id": "live-98af000dce579b07101c1e5b29284543ce9ce7f46cc378aabd9ad951784cb40f",
+      "seconds_to_next_start": 34.446,
+      "started": "2026-12-13T00:55:24.810147+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 3
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T23:55:04.861735+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:55:39.368430+08:00",
+      "provider_units": 0.0385312,
+      "reason": "budget",
+      "run_id": "live-b72a485d0dca8c984a525a4de76de92ac8091a504b96cbe5ea98f083fe1f0129",
+      "seconds_to_next_start": 34.507,
+      "started": "2026-12-12T23:54:31.400062+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 29
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:06:15.971907+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:06:50.428955+08:00",
+      "provider_units": 0.1497444,
+      "reason": "budget",
+      "run_id": "live-d1754229d753f1391ae43c6664c724f0eaf46045280377328b7967d268a2a3fe",
+      "seconds_to_next_start": 34.457,
+      "started": "2026-12-13T00:04:17.527639+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 18
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:38:38.796041+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:39:43.435153+08:00",
+      "provider_units": 0.1544956,
+      "reason": "budget",
+      "run_id": "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2",
+      "seconds_to_next_start": 64.639,
+      "started": "2026-12-13T00:36:24.916619+08:00"
+    },
+    {
+      "attempt": 2,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 21
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:42:39.465329+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:44:43.898412+08:00",
+      "provider_units": 0.1787788,
+      "reason": "budget",
+      "run_id": "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2",
+      "seconds_to_next_start": 124.433,
+      "started": "2026-12-13T00:39:43.435153+08:00"
+    },
+    {
+      "attempt": 3,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 30
+      },
+      "final_status": "success",
+      "finished": "2026-12-13T00:47:22.366277+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-13T00:51:24.562794+08:00",
+      "provider_units": 0.2857624,
+      "reason": "budget",
+      "run_id": "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2",
+      "seconds_to_next_start": 242.197,
+      "started": "2026-12-13T00:44:43.898412+08:00"
+    },
+    {
+      "attempt": 1,
+      "calls": {
+        "Meta-Llama-3-70B-Instruct": 2,
+        "deepseek-flash-2": 30
+      },
+      "final_status": "success",
+      "finished": "2026-12-12T23:03:23.184406+08:00",
+      "hold": 0.0,
+      "next_start": "2026-12-12T23:03:57.713851+08:00",
+      "provider_units": 0.3171564,
+      "reason": "budget",
+      "run_id": "live-f1ee38824d36d8609652e69bbd8e5bf0664697cd22b9d9f0c76b70fab34d343e",
+      "seconds_to_next_start": 34.529,
+      "started": "2026-12-12T22:58:29.432151+08:00"
+    }
+  ],
+  "calls": {
+    "Meta-Llama-3-70B-Instruct": 189,
+    "deepseek-flash-2": 1501
+  },
+  "daily_units": {
+    "2026-12-12": 8.855998,
+    "2026-12-13": 6.1375992
+  },
+  "last_probe": {
+    "at": "2026-12-13T01:01:00.267264+08:00",
+    "daily_remaining": 93.873024
+  },
+  "ledger_only": [
+    {
+      "at": "2026-12-12T23:03:07.206840+08:00",
+      "overlapping_attempts": [
+        "live-7be1118c704a62f614f8b87d9dae6d9228723b2f4a7ba057b8a61d0600ca4e6c/1",
+        "live-f1ee38824d36d8609652e69bbd8e5bf0664697cd22b9d9f0c76b70fab34d343e/1"
+      ],
+      "provider_units": 0.0104596
+    },
+    {
+      "at": "2026-12-12T23:03:11.336034+08:00",
+      "overlapping_attempts": [
+        "live-7be1118c704a62f614f8b87d9dae6d9228723b2f4a7ba057b8a61d0600ca4e6c/1",
+        "live-f1ee38824d36d8609652e69bbd8e5bf0664697cd22b9d9f0c76b70fab34d343e/1"
+      ],
+      "provider_units": 0.0239144
+    },
+    {
+      "at": "2026-12-12T23:15:17.434852+08:00",
+      "overlapping_attempts": [
+        "live-58ac48f7dd009902e5ed547a1bfde3ea7e524aceea44bf39a70a466f7f2c4d5e/2",
+        "live-8c9b602e71df34e7efe0fd92a094b287ed04ffcc00d4626ba739dacd77aceb8b/1"
+      ],
+      "provider_units": 0.0162164
+    },
+    {
+      "at": "2026-12-13T00:38:26.776819+08:00",
+      "overlapping_attempts": [
+        "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041/2",
+        "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2/1"
+      ],
+      "provider_units": 0.0118764
+    },
+    {
+      "at": "2026-12-13T00:42:26.610189+08:00",
+      "overlapping_attempts": [
+        "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041/3",
+        "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2/2"
+      ],
+      "provider_units": 0.0102832
+    },
+    {
+      "at": "2026-12-13T00:47:10.913719+08:00",
+      "overlapping_attempts": [
+        "live-31d01f100e6897d7503dabf2361c5a239709462ac446d56a6e53807d14f6d041/4",
+        "live-e11c0eca064ece851419bd701c10458a3c795fb777128f06288fd6b3efac6fe2/3"
+      ],
+      "provider_units": 0.011968
+    },
+    {
+      "at": "2026-12-13T00:56:12.225363+08:00",
+      "overlapping_attempts": [
+        "live-36e522b0b09c6a144c3e8597ce69a07a3f425cc46584766bf43d0580b8249a38/1",
+        "live-98af000dce579b07101c1e5b29284543ce9ce7f46cc378aabd9ad951784cb40f/1"
+      ],
+      "provider_units": 0.0033856
+    }
+  ],
+  "ledger_only_units": 0.0881036,
+  "paid_charges": 1508,
+  "provider_units": 14.9935972,
+  "response_units": 14.9054936,
+  "timeout_hold": 0.0,
+  "zero_charges": 0
+}
