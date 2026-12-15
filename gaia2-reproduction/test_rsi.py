@@ -939,6 +939,47 @@ class BudgetTests(unittest.TestCase):
                     execute.guarded_request(lambda: SimpleNamespace(headers={}), lambda: None)
                 self.assertEqual(len(budget.state()["reserved"]), 2)
 
+    def test_paid_response_survives_a_sibling_budget_pause(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            caps = {"study": 1, "3h": 2, "12h": 3}
+            budget = execute.Budget(Path(tmp), caps, lambda: {"3h": 2, "12h": 3, "lifetime": 4})
+            response = SimpleNamespace(headers={"x-litellm-response-cost": "0.25"})
+            blocked = Mock()
+
+            def finish_after_pause(**kwargs):
+                # The first request is in flight, holding the last unit. A
+                # sibling sees the reservation and closes admission.
+                with self.assertRaisesRegex(execute.Paused, "Insufficient remaining budget"):
+                    execute.guarded_request(blocked, lambda: None, max_tokens=10)
+                self.assertEqual(budget.state()["paused"], "Insufficient remaining budget")
+                return response
+
+            with (
+                patch.dict(os.environ, RSI_LIVE_STUDY=tmp, RSI_BUDGET_CAPS=json.dumps(caps)),
+                patch("rsi.execute.Budget", return_value=budget),
+                patch("rsi.execute.request_bound", return_value=1),
+            ):
+                received, _ = execute.guarded_request(finish_after_pause, lambda: None, max_tokens=10)
+                self.assertIs(received, response)
+                with self.assertRaisesRegex(execute.Paused, "Insufficient remaining budget"):
+                    execute.guarded_request(blocked, lambda: None, max_tokens=10)
+            blocked.assert_not_called()
+            state = budget.state()
+            self.assertEqual([cost for _, cost in state["charges"]], [0.25])
+            self.assertEqual((state["spent"], state["reserved"]), (0.25, {}))
+            self.assertEqual(state["paused"], "Insufficient remaining budget")
+
+    def test_over_bound_settlement_still_stops_the_caller(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            caps = {"study": 2, "3h": 2, "12h": 3}
+            budget = execute.Budget(Path(tmp), caps, lambda: {"3h": 2, "12h": 3, "lifetime": 4})
+            token = budget.reserve(1)
+            with self.assertRaisesRegex(execute.Paused, "Reported cost exceeded price bound"):
+                budget.reconcile(token, 1.01)
+            self.assertEqual(budget.state()["spent"], 1.01)
+            with self.assertRaisesRegex(execute.Paused, "Reported cost exceeded price bound"):
+                budget.reserve(0.1, restart=True)
+
     def test_parallel_last_dollar_and_reconciliation(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

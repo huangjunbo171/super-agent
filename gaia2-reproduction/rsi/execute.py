@@ -161,7 +161,9 @@ class Budget:
             if actual > bound:
                 state["paused"] = "Reported cost exceeded price bound"
             save(self.file, state)
-            if state["paused"]:
+            # A sibling can close admission while this paid request is in flight.
+            # Deliver its response for recording. reserve() still blocks new calls.
+            if state["paused"] and state["paused"] != "Insufficient remaining budget":
                 raise Paused(state["paused"])
 
 
