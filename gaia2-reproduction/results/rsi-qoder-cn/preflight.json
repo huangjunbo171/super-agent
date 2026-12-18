@@ -1,0 +1,12 @@
+{
+  "cli_version": "1.2.0",
+  "requested_model": "DeepSeek-Flash",
+  "returned_model": "dfmodel",
+  "expected_reply_received": true,
+  "turns": 1,
+  "exit_code": 0,
+  "reported_total_credits": 0.1036044384,
+  "reported_total_cost_usd": 0,
+  "account_balance_verified": false,
+  "ustc_model_equivalence_verified": false
+}

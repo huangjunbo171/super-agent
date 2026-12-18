@@ -1,0 +1,114 @@
+{
+  "historical_descriptive": {
+    "add_cross_app_chatter/v4": {
+      "common": 13,
+      "prior_only": 0,
+      "prior_success": 9.0,
+      "qoder_only": 4,
+      "qoder_success": 13
+    },
+    "annotate_existing_records/v9": {
+      "common": 16,
+      "prior_only": 0,
+      "prior_success": 14.0,
+      "qoder_only": 2,
+      "qoder_success": 16
+    },
+    "original": {
+      "common": 16,
+      "prior_only": 0,
+      "prior_success": 11.0,
+      "qoder_only": 4,
+      "qoder_success": 15
+    }
+  },
+  "summary": {
+    "by_condition": {
+      "add_cross_app_chatter/v4": {
+        "success": 16
+      },
+      "add_cross_app_chatter/v8": {
+        "success": 16
+      },
+      "annotate_existing_records/v9": {
+        "success": 16
+      },
+      "original": {
+        "failed": 1,
+        "success": 15
+      }
+    },
+    "cells_with_reported_credits": 64,
+    "comparisons": {
+      "add_cross_app_chatter/v4": {
+        "controls": 16,
+        "drops": 0,
+        "exposed": 8,
+        "exposed_drops": 0,
+        "exposure_known": 16,
+        "gains": 1,
+        "original": 15,
+        "pairs": 16,
+        "replies": {},
+        "task_ci95": [
+          0.0,
+          0.1875
+        ],
+        "task_delta": 0.0625,
+        "tasks": 16,
+        "tasks_with_drops": 0,
+        "variant": 16
+      },
+      "add_cross_app_chatter/v8": {
+        "controls": 16,
+        "drops": 0,
+        "exposed": 11,
+        "exposed_drops": 0,
+        "exposure_known": 16,
+        "gains": 1,
+        "original": 15,
+        "pairs": 16,
+        "replies": {
+          "absent": 13,
+          "mention": 3
+        },
+        "task_ci95": [
+          0.0,
+          0.1875
+        ],
+        "task_delta": 0.0625,
+        "tasks": 16,
+        "tasks_with_drops": 0,
+        "variant": 16
+      },
+      "annotate_existing_records/v9": {
+        "controls": 16,
+        "drops": 0,
+        "exposed": 13,
+        "exposed_drops": 0,
+        "exposure_known": 16,
+        "gains": 1,
+        "original": 15,
+        "pairs": 16,
+        "replies": {
+          "absent": 12,
+          "mention": 4
+        },
+        "task_ci95": [
+          0.0,
+          0.1875
+        ],
+        "task_delta": 0.0625,
+        "tasks": 16,
+        "tasks_with_drops": 0,
+        "variant": 16
+      }
+    },
+    "reported_credits": 565.802394576,
+    "status": {
+      "failed": 1,
+      "success": 63
+    },
+    "terminal": 64
+  }
+}

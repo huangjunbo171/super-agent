@@ -2,6 +2,8 @@
 
 本目录提供数据准备、原生 ReAct 运行、ERL 协议重实现、干扰变体生成和失败案例检查工具。[Issue #1](https://github.com/huangjunbo171/super-agent/issues/1) 记录前两期实验。RSI 实验见[第 1–12 轮复核](results/rsi-20261208/AUDIT_20261212.md)、[第 13–16 轮报告](results/rsi-20261212/REPORT.md)和[离线复算说明](results/rsi-20261212/README.md)。
 
+Qoder CN 使用 DeepSeek-Flash 复跑了第 16 轮的 16 道题。报告记录原题与三种干扰条件的逐题结果、用量和复算方法。[Qoder CN × GAIA2 配对报告](results/rsi-qoder-cn/REPORT.md)
+
 ## 环境与离线检查
 
 Python 3.10 或以上。以下 PowerShell 命令在本目录执行；Linux/macOS 使用 `.venv/bin/python`。

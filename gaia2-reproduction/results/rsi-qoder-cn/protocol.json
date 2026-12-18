@@ -1,0 +1,22 @@
+{
+  "are": "1.2.0",
+  "are_scenario_timeout_seconds": 1800,
+  "bridge_transport": "stdio MCP and loopback HTTP over SSH",
+  "cells": 64,
+  "dataset_split": "validation",
+  "gaia2_revision": "78ea3bdbdeec2bdcd6afa5420915d8a22f23ed99",
+  "historical_cohort": "round16 confirmation",
+  "judge": "Meta-Llama-3-70B-Instruct",
+  "matrix_sha256": "4d388f6b77c31516e6341626d951924b62681a97a9b3674b1380eeeb3a9d31ef",
+  "max_mcp_tool_invocations_per_turn": 200,
+  "max_output_tokens": 2048,
+  "order_seed": 20261218,
+  "qoder_cli": "1.2.0",
+  "qoder_request_retries": 0,
+  "qoder_session_timeout_seconds": 840,
+  "requested_model": "DeepSeek-Flash",
+  "returned_model": "dfmodel",
+  "tasks": 16,
+  "transform_seed": 20261213,
+  "workers": 3
+}
