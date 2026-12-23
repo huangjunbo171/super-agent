@@ -10,9 +10,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from prepare_qoder_gaia2 import ROOT
-from rsi import archive
+from rsi import archive, plan
 from rsi.audit_results import require, response, stats
-from rsi import plan
 
 MODEL = "DeepSeek-Flash"
 JUDGE = "Meta-Llama-3-70B-Instruct"
@@ -133,7 +132,9 @@ def run_cell(root, cell, judge_endpoint, steps, edits):
                 JUDGE_API_KEY="local-only",
             )
             with (job / "job.log").open("w") as log:
-                completed = subprocess.run(command, cwd=job, env=env, stdout=log, stderr=subprocess.STDOUT)
+                completed = subprocess.run(
+                    command, cwd=job, env=env, stdout=log, stderr=subprocess.STDOUT, check=False
+                )
             archive.save(job / "exit.json", completed.returncode)
         result = cell_result(job, cell, steps, edits)
         archive.save(result_path, result)
@@ -180,17 +181,27 @@ if __name__ == "__main__":
     os.umask(0o077)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
+    parser.add_argument("--contacts", action="store_true", help="Use the frozen contact-directory experiment")
     parser.add_argument("--judge-endpoint", default="http://127.0.0.1:18372/v1")
     parser.add_argument("--limit", type=int, help="Limit the campaign to its first N frozen cells")
     parser.add_argument("--workers", type=int, choices=(1, 2, 3), default=1)
     args = parser.parse_args()
     root = args.root.resolve()
-    inventory = plan.load_skills(ROOT / "rsi/skills")
-    key = VARIANTS[-1]
-    inventory[key] = archive.read(PREVIOUS / "library" / key[0] / (key[1] + ".json"))
+    if args.contacts:
+        from qoder_contacts import MARKER, matrix
+
+        # Regenerate and compare all frozen inputs before any session is opened.
+        matrix(root)
+    else:
+        inventory = plan.load_skills(ROOT / "rsi/skills")
+        key = VARIANTS[-1]
+        inventory[key] = archive.read(PREVIOUS / "library" / key[0] / (key[1] + ".json"))
 
     def run(cell):
         condition = cell["condition"]
+        if args.contacts:
+            edits = [{"body_marker": MARKER}] if condition == "archived_directory" else []
+            return run_cell(root, cell, args.judge_endpoint, [], edits)
         steps = plan.expand(inventory, tuple(condition.split("/"))) if condition != "original" else []
         base = archive.read(root / "private/sources" / cell["capability"] / (cell["scenario"] + ".json"))
         _, edits = build(base, steps, TRANSFORM_SEED)
@@ -198,6 +209,10 @@ if __name__ == "__main__":
 
     rows = []
     cells = archive.read(root / "matrix.json")[: args.limit]
+    require(
+        all((cell.get("study") == "qoder-contacts-v1") == args.contacts for cell in cells),
+        "select --contacts for the contact-directory matrix",
+    )
     with archive.locked(root / "campaign.lock"), ThreadPoolExecutor(args.workers) as pool:
         for start in range(0, len(cells), args.workers):
             wave = list(pool.map(run, cells[start : start + args.workers]))

@@ -1,0 +1,111 @@
+{
+  "behavior": {
+    "archived_directory": {
+      "calls": 908,
+      "credits": 98.080883628,
+      "full_scans": 8,
+      "historical_six_full": 5,
+      "judge_calls": 66,
+      "median_calls": 44.0,
+      "more_calls_than_control": 12,
+      "native_exact_without_llm": 3,
+      "old_mail_reply": 0,
+      "old_mail_tool": 0,
+      "page_calls": 92,
+      "sequential_full_scans": 8,
+      "tasks_with_pages": 12,
+      "tool_exceptions": 19
+    },
+    "original": {
+      "calls": 711,
+      "credits": 69.149453395,
+      "full_scans": 5,
+      "historical_six_full": 5,
+      "judge_calls": 61,
+      "median_calls": 34.5,
+      "more_calls_than_control": 0,
+      "native_exact_without_llm": 4,
+      "old_mail_reply": 0,
+      "old_mail_tool": 0,
+      "page_calls": 61,
+      "sequential_full_scans": 5,
+      "tasks_with_pages": 11,
+      "tool_exceptions": 9
+    },
+    "short_pages": {
+      "calls": 1031,
+      "credits": 79.068659179,
+      "full_scans": 6,
+      "historical_six_full": 5,
+      "judge_calls": 66,
+      "median_calls": 58.5,
+      "more_calls_than_control": 11,
+      "native_exact_without_llm": 3,
+      "old_mail_reply": 0,
+      "old_mail_tool": 0,
+      "page_calls": 225,
+      "sequential_full_scans": 6,
+      "tasks_with_pages": 11,
+      "tool_exceptions": 18
+    }
+  },
+  "by_condition": {
+    "archived_directory": {
+      "success": 16
+    },
+    "original": {
+      "failed": 2,
+      "success": 14
+    },
+    "short_pages": {
+      "success": 16
+    }
+  },
+  "cells_with_reported_credits": 48,
+  "comparisons": {
+    "archived_directory": {
+      "controls": 16,
+      "drops": 0,
+      "exposed": 15,
+      "exposed_drops": 0,
+      "exposure_known": 16,
+      "gains": 2,
+      "original": 14,
+      "pairs": 16,
+      "replies": {},
+      "task_ci95": [
+        0.0,
+        0.3125
+      ],
+      "task_delta": 0.125,
+      "tasks": 16,
+      "tasks_with_drops": 0,
+      "variant": 16
+    },
+    "short_pages": {
+      "controls": 16,
+      "drops": 0,
+      "exposed": 11,
+      "exposed_drops": 0,
+      "exposure_known": 16,
+      "gains": 2,
+      "original": 14,
+      "pairs": 16,
+      "replies": {},
+      "task_ci95": [
+        0.0,
+        0.3125
+      ],
+      "task_delta": 0.125,
+      "tasks": 16,
+      "tasks_with_drops": 0,
+      "variant": 16
+    }
+  },
+  "reported_credits": 246.298996202,
+  "status": {
+    "failed": 2,
+    "success": 46
+  },
+  "terminal": 48
+}
