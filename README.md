@@ -15,6 +15,8 @@ GAIA2 基础复现工具与抗干扰实验。代码位于 [gaia2-reproduction](g
 
 工具基于 ARE 1.2.0，ERL 部分依据公开协议独立实现，当前 ReAct 入口采用串行工具调用。实验结果见[一期和二期报告](gaia2-reproduction/results/issue1-20261207/phase2/REPORT_FINAL_PHASE1_PHASE2.md)、[RSI 第 1–12 轮复核](gaia2-reproduction/results/rsi-20261208/AUDIT_20261212.md)和 [RSI 第 13–16 轮复验与留出报告](gaia2-reproduction/results/rsi-20261212/REPORT.md)。
 
+[USTC 邮件签名干扰实验](gaia2-reproduction/results/rsi-ustc-20261224/REPORT.md)在 GAIA2 Search 的同一道题上完成 5 次配对。原题和等长对照均答对 5 次，调换签名后 5 次都选错发件人。
+
 ## 开始使用
 
 使用 Python 3.10 或以上，在克隆仓库后执行：

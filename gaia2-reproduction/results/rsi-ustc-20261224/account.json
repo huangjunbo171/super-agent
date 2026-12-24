@@ -1,0 +1,100 @@
+{
+  "ledger": 5.5423296,
+  "receipts": 299,
+  "pending": 0,
+  "signature": 1.4624724,
+  "other": 4.0798572,
+  "grid_scored": [
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_21_csyctc",
+      "seed": 20261223,
+      "scene_sha256": "63861ef0d6d5505a2cdeda4bc05c7a4103ccc97e4713a76fb6452975b45f60a0",
+      "score": 1,
+      "replies": 1,
+      "calls": 19,
+      "judge": 3,
+      "trace_sha256": "275dc951b7a619a3264f6b2083d9cafebf480e3b94cbf676a4fe7bbf2f67bc89",
+      "native_sha256": "5a3ba1cbffb0886022a0830af5dae2c7845e5494d5153a0f54ccc0e96df43cca",
+      "label": "P01",
+      "phase": "mailgridP1",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "get_current_user_details": 1,
+        "get_contacts": 13,
+        "list_emails": 1,
+        "search_emails": 3,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:26:24.913033+00:00",
+      "finished": "2026-12-24T02:30:07.119290+00:00",
+      "cost": 0.20218400000000003,
+      "n": 5,
+      "total": 148,
+      "reference": 30,
+      "last_integer": 30,
+      "mentions_30": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_21_csyctc",
+      "seed": 20261223,
+      "scene_sha256": "609494cb83582280402f26d39a27183b342f794d34301199a15dd5d72976d9a5",
+      "score": 0,
+      "replies": 1,
+      "calls": 82,
+      "judge": 3,
+      "trace_sha256": "857268d0ec6b83be26767f144fed1c13d18ba2f6c2287751d9d750eaacd481f6",
+      "native_sha256": "867636a75881e0d5552badc515184fcf9ce366b9f5b0f41ccda7d728ddb3d3de",
+      "label": "P01",
+      "phase": "mailgridP1",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "get_current_user_details": 1,
+        "get_contacts": 39,
+        "list_emails": 6,
+        "search_emails": 7,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:26:24.913032+00:00",
+      "finished": "2026-12-24T02:48:38.574405+00:00",
+      "cost": 2.1221780000000003,
+      "n": 133,
+      "total": 3924,
+      "reference": 30,
+      "last_integer": 29,
+      "mentions_30": false
+    }
+  ],
+  "grid_unscored": {
+    "status": "interrupted_or_failed",
+    "exit_code": 1,
+    "errors": {
+      "agents_with_verified_step_limit": 1,
+      "agent_calls": 74,
+      "agent_errors": 16,
+      "agent_error_APITimeoutError": 1,
+      "agent_error_Paused": 15
+    },
+    "manifest_sha256": "0def3bf2040e277e5da2a6efb63ee7cfb447e06af5a8261096bf5f39339d9329",
+    "timeout_reserve": 2.101248,
+    "reason": "Signature target achieved; four-part grid control failed and close request timed out"
+  },
+  "campaign": {
+    "rule": "signature20261224",
+    "fixed": [
+      true,
+      true,
+      true
+    ],
+    "fresh": [
+      true,
+      true
+    ],
+    "passed": true
+  }
+}

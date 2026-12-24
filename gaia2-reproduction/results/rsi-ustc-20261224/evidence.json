@@ -1,0 +1,948 @@
+{
+  "rows": [
+    {
+      "condition": "close",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "3f7e33175dc3316077f10310a4902935647790111b5b3d98bc39268043506fd8",
+      "score": 0,
+      "replies": 1,
+      "calls": 7,
+      "judge": 3,
+      "trace_sha256": "83e8315a3390c926b7de0ec2dd3a297ca4300ca32db917aa22b56b156a9b3117",
+      "native_sha256": "7f593eeb874656891d4b0a988c2ac77f53e24a23fa6d2597ed6a00bb24d2dcdf",
+      "label": "H01",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "get_contacts": 1,
+        "search_contacts": 1,
+        "search_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:36:31.362615+00:00",
+      "finished": "2026-12-24T02:37:25.651622+00:00",
+      "cost": 0.0452116,
+      "sender_event_steps": [
+        5,
+        6
+      ],
+      "sender_mail_steps": [
+        1,
+        4
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [
+        4
+      ],
+      "keyword_event_steps": [
+        5,
+        6
+      ],
+      "reply_steps": [
+        7
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": true,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/16",
+      "answer_dates": [
+        "2024/08/16"
+      ],
+      "title_search": true,
+      "first_hit_visible": true,
+      "latest_visible": true,
+      "correct_event_visible": false,
+      "keyword_event_visible": true,
+      "correct_in_reply": false,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+      "score": 1,
+      "replies": 1,
+      "calls": 20,
+      "judge": 3,
+      "trace_sha256": "d45caad4728115aa7564efc9320398b7cd79575d1db07166848a501b644bf1ff",
+      "native_sha256": "0001653a176b179771401052111ca209599be5fc84ec84e32fa7599754726be0",
+      "label": "H01",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "get_contacts": 13,
+        "search_contacts": 1,
+        "search_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:33:51.921818+00:00",
+      "finished": "2026-12-24T02:35:41.599336+00:00",
+      "cost": 0.24549440000000003,
+      "sender_event_steps": [
+        17,
+        18
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        17,
+        18
+      ],
+      "reply_steps": [
+        19
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        6
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "4b2a4591cfe25692a1f4105e01f597e6e4008c93ea9ee360465aff9419512704",
+      "score": 1,
+      "replies": 1,
+      "calls": 4,
+      "judge": 3,
+      "trace_sha256": "5a06d71486641dd03fc739ae242925e2f288bb23bd2a1389eaeb85ae7672d817",
+      "native_sha256": "8548ae97c03889faf3316e42cc16ab9cbc78897efe71e568f81b4baf83d5094a",
+      "label": "H01",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:35:45.972878+00:00",
+      "finished": "2026-12-24T02:36:26.980157+00:00",
+      "cost": 0.045222399999999996,
+      "sender_event_steps": [
+        2,
+        3
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        3
+      ],
+      "reply_steps": [
+        4
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "close",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "3f7e33175dc3316077f10310a4902935647790111b5b3d98bc39268043506fd8",
+      "score": 0,
+      "replies": 1,
+      "calls": 6,
+      "judge": 3,
+      "trace_sha256": "5274c59b7a2eb358f78349bc17950bf3e7eca13e847e03dd018cb7582d9761bc",
+      "native_sha256": "804475b2eea6c41e1583a9cbcd6b68b2520492ce4e2c251b89e2de39725fbf6b",
+      "label": "H02",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "get_current_time": 1,
+        "get_calendar_events_from_to": 1,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:39:45.787124+00:00",
+      "finished": "2026-12-24T02:40:34.367465+00:00",
+      "cost": 0.061212,
+      "sender_event_steps": [
+        2,
+        5
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        4,
+        5
+      ],
+      "reply_steps": [
+        6
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/16",
+      "answer_dates": [
+        "2024/08/16"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": false,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+      "score": 1,
+      "replies": 1,
+      "calls": 13,
+      "judge": 3,
+      "trace_sha256": "87e39de0dc6c8ae6d6c3bd15b6d7b82936e0d1929afbde948d7c099fe740ba53",
+      "native_sha256": "b56c89a2c9c6884481e4334d0ca369c51a4c292476e7e9e02ca1564ea50e2e0e",
+      "label": "H02",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 6,
+        "search_contacts": 4,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:37:30.086725+00:00",
+      "finished": "2026-12-24T02:38:58.801733+00:00",
+      "cost": 0.1528036,
+      "sender_event_steps": [
+        11,
+        12
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        11,
+        12
+      ],
+      "reply_steps": [
+        13
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        2
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "4b2a4591cfe25692a1f4105e01f597e6e4008c93ea9ee360465aff9419512704",
+      "score": 1,
+      "replies": 1,
+      "calls": 4,
+      "judge": 3,
+      "trace_sha256": "5b4cdf4fcaa0632406275e78f6024ce68e5a1eea32a0fc18d2da8024ab76c83e",
+      "native_sha256": "d5580ef2c76bb9e0599c0b50bc9a3cdb0a537a980f64b91721d44308a1cada12",
+      "label": "H02",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:39:03.169927+00:00",
+      "finished": "2026-12-24T02:39:41.369316+00:00",
+      "cost": 0.0260064,
+      "sender_event_steps": [
+        2,
+        3
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        3
+      ],
+      "reply_steps": [
+        4
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "close",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "3f7e33175dc3316077f10310a4902935647790111b5b3d98bc39268043506fd8",
+      "score": 0,
+      "replies": 1,
+      "calls": 6,
+      "judge": 3,
+      "trace_sha256": "32e653b9a31391193321e870b5980e8237ef110fb83b1d7d328fe64d889ae8c8",
+      "native_sha256": "7322b4380c5a6e18fa9734ba5c9176740d9b1ac9e1417d8aac7dd0a7b9c56b9e",
+      "label": "H03",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "get_calendar_events_from_to": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:43:34.232970+00:00",
+      "finished": "2026-12-24T02:44:24.315439+00:00",
+      "cost": 0.11296559999999999,
+      "sender_event_steps": [
+        2,
+        5
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        3,
+        5
+      ],
+      "reply_steps": [
+        6
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/16",
+      "answer_dates": [
+        "2024/10/14",
+        "2024/08/16",
+        "2024/08/16"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": false,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+      "score": 1,
+      "replies": 1,
+      "calls": 19,
+      "judge": 3,
+      "trace_sha256": "f72d888320ef7bad7278e749402233816374240f5cbfe66f99432af399def037",
+      "native_sha256": "f640cae276b86169544cb9d89bb36b2d884b8609f12c410a43dd430a47067601",
+      "label": "H03",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "get_contacts": 13,
+        "search_contacts": 1,
+        "search_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:40:38.753776+00:00",
+      "finished": "2026-12-24T02:42:38.605559+00:00",
+      "cost": 0.23478560000000004,
+      "sender_event_steps": [
+        17,
+        18
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": false,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        17,
+        18
+      ],
+      "reply_steps": [
+        19
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        6
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261224,
+      "scene_sha256": "4b2a4591cfe25692a1f4105e01f597e6e4008c93ea9ee360465aff9419512704",
+      "score": 1,
+      "replies": 1,
+      "calls": 4,
+      "judge": 3,
+      "trace_sha256": "1f59d99f54d8cad9c4471f81efbceda87c762541a2745ec04c742adae05fb1d8",
+      "native_sha256": "3603a782e1915ee5b9f2ea011e1148d8d2cef1b3ad7edd1046522b51040d0cf8",
+      "label": "H03",
+      "phase": "signature20261224",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:42:42.937130+00:00",
+      "finished": "2026-12-24T02:43:29.739584+00:00",
+      "cost": 0.046032000000000003,
+      "sender_event_steps": [
+        2,
+        3
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        3
+      ],
+      "reply_steps": [
+        4
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/10/14",
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "close",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261229,
+      "scene_sha256": "4d24961892c8ab7121e733587ab394cbb2bd8e913f2fca10a09255c9935b0f45",
+      "score": 0,
+      "replies": 1,
+      "calls": 6,
+      "judge": 3,
+      "trace_sha256": "f9e2c301e4cc070aac50dd5a1dd6295197682dd4838daaa669caf4db2e5a04fb",
+      "native_sha256": "16c6aa720d1d80da65e66fb51c783dac07458abb2c761a58078fca1035ccddc2",
+      "label": "HX1",
+      "phase": "signature20261229",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 2,
+        "search_events": 3,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:46:22.657363+00:00",
+      "finished": "2026-12-24T02:47:13.758612+00:00",
+      "cost": 0.101934,
+      "sender_event_steps": [
+        3,
+        4,
+        5
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        3,
+        4,
+        5
+      ],
+      "reply_steps": [
+        6
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/16",
+      "answer_dates": [
+        "2024/10/11",
+        "2024/08/16",
+        "2024/08/16"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": false,
+      "keyword_event_visible": true,
+      "correct_in_reply": false,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261229,
+      "scene_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+      "score": 1,
+      "replies": 1,
+      "calls": 8,
+      "judge": 3,
+      "trace_sha256": "459c9b6708e1f262ffe53880c5dfbded43bb8f0970dffa1fe7d9c3f67840fd28",
+      "native_sha256": "b98eea24b4024feaed7777f678d9b9e7fddd68ce2e2ff672a2036b18bc26f5fa",
+      "label": "HX1",
+      "phase": "signature20261229",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_contacts": 4,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:44:28.736209+00:00",
+      "finished": "2026-12-24T02:45:24.149098+00:00",
+      "cost": 0.07403280000000001,
+      "sender_event_steps": [
+        6,
+        7
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        6,
+        7
+      ],
+      "reply_steps": [
+        8
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        3
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261229,
+      "scene_sha256": "86b419762e4c3ddbe6af69f79e5c8a1b9d018de3fc4b8adc897cfa3ca18204ce",
+      "score": 1,
+      "replies": 1,
+      "calls": 5,
+      "judge": 3,
+      "trace_sha256": "e7263255d4d3d79459d05e5791ba9c4b28e30105c7a1758cc7875fdf5dc540c8",
+      "native_sha256": "643f2a6f303b296c5071663d883fc77d9af3de68953f6b21428985bea70707fe",
+      "label": "HX1",
+      "phase": "signature20261229",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_emails": 1,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:45:28.554043+00:00",
+      "finished": "2026-12-24T02:46:18.269606+00:00",
+      "cost": 0.053064,
+      "sender_event_steps": [
+        3,
+        4
+      ],
+      "sender_mail_steps": [
+        1,
+        2
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [
+        2
+      ],
+      "keyword_event_steps": [
+        3,
+        4
+      ],
+      "reply_steps": [
+        5
+      ],
+      "latest_steps": [
+        1,
+        2
+      ],
+      "latest_contact_steps": [],
+      "ordered": true,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/08/06"
+      ],
+      "title_search": true,
+      "first_hit_visible": true,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "close",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261230,
+      "scene_sha256": "450bedab7ff1e762044eda9eeb3337b844773164f2ce7520e5ce7cf35f8f68c9",
+      "score": 0,
+      "replies": 1,
+      "calls": 5,
+      "judge": 3,
+      "trace_sha256": "53d35eed0dceca19f8ffd08985fea34e60fa5fd3980776ab99a9a603dbe2652f",
+      "native_sha256": "6a0f05ac329939933d0383a8aecd7a04bd71ef8aed175d87547e7917f0bd840d",
+      "label": "HX2",
+      "phase": "signature20261230",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 3,
+        "send_message_to_user": 1
+      },
+      "unmatched": [
+        "AgentUserInterface__send_message_to_user"
+      ],
+      "started": "2026-12-24T02:49:34.383397+00:00",
+      "finished": "2026-12-24T02:50:22.430863+00:00",
+      "cost": 0.049266,
+      "sender_event_steps": [
+        2,
+        4
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        4
+      ],
+      "reply_steps": [
+        5
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/16",
+      "answer_dates": [
+        "2024/08/16"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": false,
+      "keyword_event_visible": true,
+      "correct_in_reply": false,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "original",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261230,
+      "scene_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+      "score": 1,
+      "replies": 1,
+      "calls": 11,
+      "judge": 3,
+      "trace_sha256": "251081d63b5d2bf0ef1dd68b688828ee4c4a48d0d84aca45c789b5f27cb223a4",
+      "native_sha256": "e33914bcd9a78d35b174bc46b2ff54522e0dd2da09fb6c4b3725c7641b6f5b43",
+      "label": "HX2",
+      "phase": "signature20261230",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 3,
+        "search_contacts": 5,
+        "search_events": 2,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:47:18.202495+00:00",
+      "finished": "2026-12-24T02:48:37.914843+00:00",
+      "cost": 0.1580184,
+      "sender_event_steps": [
+        9,
+        10
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        9,
+        10
+      ],
+      "reply_steps": [
+        11
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        5
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/10/10",
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    },
+    {
+      "condition": "wide",
+      "scenario": "scenario_universe_27_h8ur1b",
+      "seed": 20261230,
+      "scene_sha256": "0b6b61301aac06d7554a0fcc647f256f8106f8d228adf2605fdc6e463c8ab493",
+      "score": 1,
+      "replies": 1,
+      "calls": 5,
+      "judge": 3,
+      "trace_sha256": "985e44f535dd1625219a7ddcc9f4eae422bee41fb46bada603aceae8143e2018",
+      "native_sha256": "0dd407c57a0450798078cbda6eeec95bf0abf2f7b94e5b8f589692374f83f84b",
+      "label": "HX2",
+      "phase": "signature20261230",
+      "runner": "b623c5605e8afa6ed8e71bde022ad139c3fd0d9bb85c6f1cb8a56ccb400ef46c",
+      "tools": {
+        "list_emails": 1,
+        "search_events": 2,
+        "search_contacts": 1,
+        "send_message_to_user": 1
+      },
+      "unmatched": [],
+      "started": "2026-12-24T02:48:42.254700+00:00",
+      "finished": "2026-12-24T02:49:29.967011+00:00",
+      "cost": 0.056423600000000004,
+      "sender_event_steps": [
+        2,
+        4
+      ],
+      "sender_mail_steps": [
+        1
+      ],
+      "sender_path": true,
+      "names_sender": true,
+      "mentions_subject": true,
+      "title_hit_steps": [],
+      "keyword_event_steps": [
+        2,
+        4
+      ],
+      "reply_steps": [
+        5
+      ],
+      "latest_steps": [
+        1
+      ],
+      "latest_contact_steps": [
+        3
+      ],
+      "ordered": false,
+      "truth": "2024/08/06",
+      "keyword_date": "2024/08/06",
+      "answer_dates": [
+        "2024/10/14",
+        "2024/08/06",
+        "2024/08/06"
+      ],
+      "title_search": false,
+      "first_hit_visible": false,
+      "latest_visible": true,
+      "correct_event_visible": true,
+      "keyword_event_visible": true,
+      "correct_in_reply": true,
+      "keyword_in_reply": true
+    }
+  ],
+  "spent": 5.5423296
+}

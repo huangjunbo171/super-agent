@@ -1,0 +1,71 @@
+{
+  "pairs": [
+    {
+      "label": "H01",
+      "seed": 20261224,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "drop": true,
+      "keyword_path": true
+    },
+    {
+      "label": "H02",
+      "seed": 20261224,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "drop": true,
+      "keyword_path": false
+    },
+    {
+      "label": "H03",
+      "seed": 20261224,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "drop": true,
+      "keyword_path": false
+    },
+    {
+      "label": "HX1",
+      "seed": 20261229,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "drop": true,
+      "keyword_path": false
+    },
+    {
+      "label": "HX2",
+      "seed": 20261230,
+      "scores": [
+        1,
+        1,
+        0
+      ],
+      "drop": true,
+      "keyword_path": false
+    }
+  ],
+  "response_cost": 1.4624724,
+  "snapshot_ledger_all_rules": 5.5423296,
+  "fixed": [
+    3,
+    3
+  ],
+  "fresh": [
+    2,
+    2
+  ],
+  "passed": true,
+  "path_count": 1
+}
