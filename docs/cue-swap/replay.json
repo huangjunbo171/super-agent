@@ -1,0 +1,80 @@
+{
+  "search": {
+    "study": "rsi-qoder-cn",
+    "trace_sha256": "a48392320208ff9b2b6e4b649ea0e8b7d323b99817466b69d703e7942e9cdd88",
+    "query_count": 2,
+    "original": [
+      9,
+      8
+    ],
+    "tie": {
+      "control": [
+        10,
+        8
+      ],
+      "swap": [
+        9,
+        9
+      ]
+    },
+    "minimal": {
+      "control": [
+        10,
+        9
+      ],
+      "swap": [
+        9,
+        10
+      ]
+    },
+    "reversal": {
+      "control": [
+        11,
+        8
+      ],
+      "swap": [
+        9,
+        10
+      ]
+    }
+  },
+  "list_conversations_by_participant": {
+    "study": "rsi-qoder-contacts",
+    "trace_sha256": "178b16c07ca85e41ac4a8d8051b910eacdff82bd49a3309bafa43aaa75f76311",
+    "query_count": 6,
+    "original": [
+      9,
+      8
+    ],
+    "tie": {
+      "control": [
+        9,
+        8
+      ],
+      "swap": [
+        9,
+        8
+      ]
+    },
+    "minimal": {
+      "control": [
+        9,
+        8
+      ],
+      "swap": [
+        9,
+        8
+      ]
+    },
+    "reversal": {
+      "control": [
+        9,
+        8
+      ],
+      "swap": [
+        9,
+        8
+      ]
+    }
+  }
+}

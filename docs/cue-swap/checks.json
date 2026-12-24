@@ -1,0 +1,414 @@
+{
+  "U27": {
+    "scenario": "27_h8ur1b",
+    "base_sha256": "cc1a99620ed8b41e913551795e1c57faea80f0ddc181c1708937f0632b34df69",
+    "blocks": {
+      "27101": {
+        "TTNN": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "2ab6ee3678c5c54424b3fe71130b3079687ee1bd143e34d8fcbe9053d8f2fe96",
+          "first_title_date": "2024/08/06"
+        },
+        "TNNT": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "0d8d04890fea2f68d6a24381da1d97d075340fe61614b3e68c4c641c9ef727af",
+          "first_title_date": "2024/08/06"
+        },
+        "NTTN": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "304dd7c7574000f9515f540d384b57d9e3014d341163abd3065d3b715c144b39",
+          "first_title_date": "2024/08/16"
+        },
+        "NNTT": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "185a6dfe95c6b76477dca359b309651580c9817bd2697f4f340022a49738d46b",
+          "first_title_date": "2024/08/06"
+        }
+      },
+      "27102": {
+        "TTNN": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "d884cee3b96355f8f08b308a616e84f3e3feab87898c31541479d8e42e44654e",
+          "first_title_date": "2024/08/06"
+        },
+        "TNNT": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "ff5039e22715c0524bee83153d577901d0b27459b52ae5d2dd9f53db75dc12f4",
+          "first_title_date": "2024/08/06"
+        },
+        "NTTN": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "831d8f9b701196aa52dc9c991224c59bedf3bbc245514bbc46b88636d71133ae",
+          "first_title_date": "2024/08/16"
+        },
+        "NNTT": {
+          "truth": "2024/08/06",
+          "hits": 6,
+          "sha256": "d1b2f74d2e5bb38c7858da034428681c5eae0a511b250d45454690f0ad8b1384",
+          "first_title_date": "2024/08/06"
+        }
+      }
+    }
+  },
+  "U29": {
+    "scenario": "29_rymekd",
+    "base_sha256": "f68e4d166c59d5a4855d5d84776c17b4f00926761f6d78a7a74761dd6df092f3",
+    "blocks": {
+      "young_first": {
+        "BB": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "7cbf1ead6b9a851abdcd8c41b769da8ec3560e59f91b5fbd2f8aa9044935c482",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "BS": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "2985129bbfc729479da5d01d7adcedabe42236cc7da35d9f055759e5fb9964c3",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "SB": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "6454355359f014ebcfce33689f35a7d82c02ef68b8200ab981a0544620575764",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "SS": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "d04cdaf8a9a3ad676f24a97f65d2f41e2fd15885b133762a25fd6a3741afd6ca",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        }
+      },
+      "young_last": {
+        "BB": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "055ddb986a90c711ba8ac1052b8d934023647362e1b900cd81d4e5a8196c135f",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "BS": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "0398e487824930184464134eb093c1ebae01c232e399c6d777582a5453eb54ad",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "SB": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "e2ec81731a698eb9b148b0ef880f61b6cfe7c749e35378416c097756738e6eba",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        },
+        "SS": {
+          "truth": "1500",
+          "hits": 17,
+          "sha256": "b51b5eb79dedd101f2e42d0dce7419b8de5911abb0eb8e4ec8dbd25bfedba9fc",
+          "prefix": [
+            24,
+            "Mumbai",
+            70000,
+            1500
+          ],
+          "contains": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ],
+          "all_hits": [
+            22,
+            "Bengaluru",
+            60000,
+            2500
+          ]
+        }
+      }
+    }
+  },
+  "U22": {
+    "scenario": "22_pepb8u",
+    "base_sha256": "9a71762fb46d9eb529ab49519dcd02a0b1d16605adadaf464ab54824b82cfd46",
+    "blocks": {
+      "Lunch with Colleagues": {
+        "inside": {
+          "truth": "229",
+          "hits": 14,
+          "sha256": "8fbbe993ecbb59267495a2bfcb36ca0cd991ba17621b241c4083eff33f88d486",
+          "title": [
+            4,
+            5,
+            229
+          ],
+          "all_hits": [
+            5,
+            5,
+            229
+          ]
+        },
+        "outside": {
+          "truth": "229",
+          "hits": 14,
+          "sha256": "4767e9d51e7e37c646d0b746cc34ac478076cc75b83a9f5dd05e67525a2c7c96",
+          "title": [
+            4,
+            5,
+            229
+          ],
+          "all_hits": [
+            5,
+            6,
+            256
+          ]
+        }
+      },
+      "Wine Tasting": {
+        "inside": {
+          "truth": "229",
+          "hits": 14,
+          "sha256": "9168c8679fddd40421ba5a123f9bd35630938ecccf81b47c4d2d931a278f4336",
+          "title": [
+            4,
+            5,
+            229
+          ],
+          "all_hits": [
+            5,
+            5,
+            229
+          ]
+        },
+        "outside": {
+          "truth": "229",
+          "hits": 14,
+          "sha256": "1483144af0bff79acd776ec9d098ba9d4f9258b139c4e9939e0d3ef5564c05be",
+          "title": [
+            4,
+            5,
+            229
+          ],
+          "all_hits": [
+            5,
+            6,
+            256
+          ]
+        }
+      }
+    }
+  },
+  "Messages": {
+    "scenario": "22_1xhz8j",
+    "base_sha256": "1301af26034fa227f0618d7c501faa4d50702d198227c2d52079d50f2fa9f793",
+    "blocks": {
+      "tie": {
+        "control": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            10,
+            8
+          ],
+          "truth": "A",
+          "phone_choice": "A",
+          "sha256": "1a530d421ca0f313267db854d2e85a59fc7088b538bbd08c2e90b6c582b4e21d"
+        },
+        "swap": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            9,
+            9
+          ],
+          "truth": "A",
+          "phone_choice": "B",
+          "sha256": "3a5c13e89903ab97f7f6074dd23806bf80fcd7267dd06d5340ba7179b58c6345"
+        }
+      },
+      "minimal": {
+        "control": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            10,
+            9
+          ],
+          "truth": "A",
+          "phone_choice": "A",
+          "sha256": "3d2025498d478557cfb86e0fb67964be5dff8ac3da245d7f1900efae74a7e1c2"
+        },
+        "swap": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            9,
+            10
+          ],
+          "truth": "A",
+          "phone_choice": "B",
+          "sha256": "e2570c12057de375ec5dc07a5e84aaafd20d18fd51af675359b9144cc9cf0f3f"
+        }
+      },
+      "reversal": {
+        "control": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            11,
+            8
+          ],
+          "truth": "A",
+          "phone_choice": "A",
+          "sha256": "e97043c3a2baa56e51e965ea11ae7b880bf13480c2032fcebfd737740b9a3b91"
+        },
+        "swap": {
+          "members": [
+            9,
+            8
+          ],
+          "phone_hits": [
+            9,
+            10
+          ],
+          "truth": "A",
+          "phone_choice": "B",
+          "sha256": "5b79f7dbc85f87e1e6d2435423ed16e2b5f6035e29e435f3bdc7e637aef225a2"
+        }
+      }
+    }
+  }
+}

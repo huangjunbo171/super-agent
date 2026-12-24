@@ -17,6 +17,8 @@ GAIA2 基础复现工具与抗干扰实验。代码位于 [gaia2-reproduction](g
 
 [USTC 邮件签名干扰实验](gaia2-reproduction/results/rsi-ustc-20261224/REPORT.md)在 GAIA2 Search 的同一道题上完成 5 次配对。原题和等长对照均答对 5 次，调换签名后 5 次都选错发件人。
 
+[线索位置干扰实验方案](docs/cue-swap/README.md)先检验邮件签名如何影响选人，再检验按手机号搜索能否替代会话成员统计。[逐条件预测表](docs/cue-swap/matrix.csv)列出四道题的对照、预期误答、场景指纹和建议运行次数。
+
 ## 开始使用
 
 使用 Python 3.10 或以上，在克隆仓库后执行：
